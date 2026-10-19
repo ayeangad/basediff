@@ -10,7 +10,7 @@ Date: 2026-10-19. Everything below comes from files in this repo (`results/summa
 | A's production logs on 1,500 inputs, with top-20 log-probs | done |
 | 6 rebuilds on Qwen3-0.6B: R1-log, R2, R2-KD, R3, R4, R4-rand | done (25–35 min each) |
 | R0a (zero-shot prompt with the written rules) | done |
-| R0b (3-shot, 300-row subset) | PENDING_R0B |
+| R0b (3-shot, 300-row subset) | done (23 min at batch 1) |
 | Scoring on test_id (600) and test_drift (200) | done |
 | Off-task ARC-Easy (500 items, paired) | PENDING_OFFTASK |
 
@@ -68,7 +68,7 @@ PENDING_EXTRA
 
 ## 4. What it means (plain words)
 
-1. **Fine-tuning still matters at this size.** The new base with written rules scores 0%: it cannot even pull the last 4 account digits.
+1. **Fine-tuning still matters at this size.** The new base with written rules scores 0%; with 3 worked examples it scores 3.3% against A's 63.0% on the same 300 rows. Examples help with formats (last-4 digits 1% → 25%, dates 97%), but not with the rules (risk_flag 45%, purpose_code 50%).
 2. **Accuracy hides regressions.** The best rebuild (R1-log, +10.8 points) still breaks 79 tickets the old model got right (13.2%), about 6× the seed-noise floor (2.0%). Most of these (57/79) are `risk_flag`. Under the pre-registered gate, **no rebuild would SHIP.** Every one has a flip rate far above the floor, which is exactly what the diff report is for.
 3. **Rebuilding from the old model's logs does not work here.**
    - R2, R2-KD and R3 all score *below* the model they replace.
@@ -82,7 +82,7 @@ PENDING_EXTRA
 
 | | Hypothesis | Result |
 |---|---|---|
-| H1 | best R0 ≥ 5 pts below A | **Supported** (R0a 0% vs 62.3%; R0b: PENDING_R0B_SHORT) |
+| H1 | best R0 ≥ 5 pts below A | **Supported** (R0a 0% vs 62.3%; R0b 3-shot 3.3% vs A 63.0% on the same 300 rows) |
 | H2 | R3 ≥ 95% of R1-log accuracy | **Not supported** (75%: 55.2 vs 73.2) |
 | H3 | R2 inherits more of A's errors than R1-log; R3/R4 reduce it | **Supported** (80% vs 22%; R3 66%, R4 61%) |
 | H4 | R4 beats R4-rand (overall and policy slice) | **Not supported** (59.2 vs 59.8; policy 0% vs 5%) |
