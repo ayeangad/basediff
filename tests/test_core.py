@@ -18,11 +18,18 @@ def write(path, rows):
     return path
 
 
+def twin(path):
+    """A copy of a file: comparing a file with itself is (rightly) an error."""
+    t = path.with_name("twin_" + path.name)
+    t.write_text(path.read_text())
+    return t
+
+
 # --- inputs ---------------------------------------------------------------------
 def test_int_and_string_ids_match(tmp_path):
     gold = write(tmp_path / "g.jsonl", [{"id": i, "gold": "a"} for i in range(5)])
     pred = write(tmp_path / "p.jsonl", [{"id": str(i), "pred": "a"} for i in range(5)])
-    d = compare_files(pred, pred, gold)["diff"]
+    d = compare_files(pred, twin(pred), gold)["diff"]
     assert d["old_acc"] == 1.0 and d["files"]["old"]["missing"] == 0
 
 
@@ -30,8 +37,8 @@ def test_missing_ids_stop_unless_allowed(tmp_path):
     gold = write(tmp_path / "g.jsonl", [{"id": i, "gold": "a"} for i in range(5)])
     pred = write(tmp_path / "p.jsonl", [{"id": i, "pred": "a"} for i in range(4)])
     with pytest.raises(BasediffError, match="join problem"):
-        compare_files(pred, pred, gold)
-    d = compare_files(pred, pred, gold, allow_missing=True)["diff"]
+        compare_files(pred, twin(pred), gold)
+    d = compare_files(pred, twin(pred), gold, allow_missing=True)["diff"]
     assert d["old_acc"] == 0.8
 
 
@@ -39,15 +46,15 @@ def test_key_checked_on_every_row_with_line_number(tmp_path):
     gold = write(tmp_path / "g.jsonl", [{"id": 0, "gold": "a"}, {"id": 1, "gold": "a"}])
     pred = write(tmp_path / "p.jsonl", [{"id": 0, "pred": "a"}, {"id": 1, "other": "a"}])
     with pytest.raises(BasediffError, match=r"p.jsonl:2: no 'pred' key"):
-        compare_files(pred, pred, gold)
+        compare_files(pred, twin(pred), gold)
 
 
 def test_gold_inside_prediction_file_and_given_scorer(tmp_path):
     old = write(tmp_path / "o.jsonl", [{"id": i, "pred": "x", "expected": "x" if i % 2 else "y"} for i in range(6)])
-    d = compare_files(old, old)["diff"]
+    d = compare_files(old, twin(old))["diff"]
     assert d["files"]["gold"]["key"] == "expected" and d["old_acc"] == 0.5
     judged = write(tmp_path / "j.jsonl", [{"id": i, "response": "...", "correct": i < 4} for i in range(6)])
-    d = compare_files(judged, judged, scorer="given")["diff"]
+    d = compare_files(judged, twin(judged), scorer="given")["diff"]
     assert d["old_acc"] == pytest.approx(4 / 6)
 
 
@@ -175,14 +182,14 @@ def test_exit_codes_and_outputs(tmp_path):
     assert "&lt;b&gt;a&lt;/b&gt;" in html and "<b>a</b>" not in html  # model text escaped
     for needle in ("http://", "https://", "src=", "@import", "url("):
         assert needle not in html  # nothing fetched from the network
-    assert main(["compare", str(old), str(old), "--gold", str(gold)]) == 1  # identical, no noise level: REVIEW
+    assert main(["compare", str(old), str(twin(old)), "--gold", str(gold)]) == 1  # identical, no noise level: REVIEW
 
 
 def test_errors_never_look_like_a_verdict(tmp_path, capsys):
     with pytest.raises(SystemExit) as e:
         main(["compare", "a.jsonl", "b.jsonl", "--not-a-flag"])
     assert e.value.code == 64
-    assert main(["compare", str(tmp_path / "missing.jsonl"), str(tmp_path / "missing.jsonl")]) == 64
+    assert main(["compare", str(tmp_path / "missing.jsonl"), str(tmp_path / "missing2.jsonl")]) == 64
     assert "file not found" in capsys.readouterr().err
 
 
@@ -216,10 +223,10 @@ def _exact(tmp_path, n, broken=0, floor_broken=0, fixed=0, tag=""):
 def test_no_flips_on_a_tiny_set_is_review_not_ship(tmp_path):
     g = write(tmp_path / "g.jsonl", [{"id": i, "gold": "a"} for i in range(15)])
     o = write(tmp_path / "o.jsonl", [{"id": i, "pred": "a"} for i in range(15)])
-    res = compare_files(o, o, g, floor_path=o)
+    res = compare_files(o, twin(o), g, floor_path=o)
     v = gate(res["diff"], res["floor"])
     assert v["verdict"] == "REVIEW" and v["checks"]["noise"]["status"] == "borderline"
-    assert main(["compare", str(o), str(o), "--gold", str(g), "--floor", str(o)]) == 1
+    assert main(["compare", str(o), str(twin(o)), "--gold", str(g), "--floor", str(o)]) == 1
     # 40 items, the new model fixes 10 and breaks none: still too few items to SHIP
     assert _exact(tmp_path, 40, broken=0, floor_broken=0, fixed=8)["verdict"] == "REVIEW"
 
@@ -347,3 +354,22 @@ def test_custom_scorer_and_slice_by_topic(tmp_path, capsys):
     rc, line, out = _acc(["compare", f["old"], f["new"], "--gold", f["gold"], "--scorer", f"{sc}:contains",
                           "--slice-by", "topic"], capsys)
     assert line.startswith(EXPECTED) and "slices" in out
+
+
+def test_contains_scorer(tmp_path, capsys):
+    from basediff.core.scorers import load_scorer
+    c = load_scorer("contains")
+    assert c("The capital is Paris.", "paris").correct and c("answer: 42", 42).correct
+    assert not c("Rome", "Paris").correct and c("Rome", "Paris").reason == "gold not in answer"
+    assert not c(None, "x").correct and not c("", "").correct
+    f = _qa(tmp_path)
+    verbose = write(tmp_path / "v.jsonl", [{"id": f"q{i}", "prediction": f"I think it is {p}"} for i, p in enumerate(NEW)])
+    assert _acc(["compare", f["old"], str(verbose), "--gold", f["gold"], "--scorer", "contains"], capsys)[1].startswith(EXPECTED)
+
+
+def test_same_file_and_key_for_both_models_is_an_error(tmp_path, capsys):
+    rows = [{"id": i, "expected": "a", "old": "a", "new": "b"} for i in range(5)]
+    both = write(tmp_path / "both.jsonl", rows)
+    assert main(["compare", str(both), str(both), "--pred-key", "new"]) == 64
+    assert "--old-key and --new-key" in capsys.readouterr().err
+    assert main(["compare", str(both), str(both), "--old-key", "old", "--new-key", "new"]) in (0, 1, 2)
