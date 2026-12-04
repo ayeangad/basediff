@@ -1,23 +1,17 @@
 [project]
 name = "basediff"
 version = "0.1.0"
-description = "What breaks when a fine-tuned specialist moves to a new base model, and how to catch it before you ship"
+description = "Compare an old and a new model example by example: what broke, what got fixed, and a SHIP / REVIEW / BLOCK verdict"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = [
-    "torch",
-    "transformers>=5",
-    "peft",
-    "faker",
-    "scipy",
-    "pyyaml",
-    "lm-eval",
-]
+# `basediff compare` needs only the standard library; the payments study needs [study]
+dependencies = []
 
 [project.scripts]
 basediff = "basediff.cli:main"
 
 [project.optional-dependencies]
+study = ["torch", "transformers>=5", "peft", "faker", "pyyaml", "lm-eval"]
 dev = ["pytest"]
 
 [build-system]
