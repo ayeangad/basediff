@@ -53,6 +53,7 @@
     "models": {
       "A_prime": {
         "n": 600,
+        "old_right": 374,
         "counts": {
           "both_right": 362,
           "both_wrong_same": 173,
@@ -71,6 +72,11 @@
         "flip_ci": [
           0.011477178627043526,
           0.03463005434610916
+        ],
+        "flip_rate_of_right": 0.03208556149732621,
+        "flip_ci_of_right": [
+          0.018447841708584867,
+          0.05523771653479037
         ],
         "fix_rate": 0.043333333333333335,
         "mcnemar_p": 0.03355243967962451,
@@ -206,6 +212,7 @@
       },
       "R0a": {
         "n": 600,
+        "old_right": 374,
         "counts": {
           "flip": 374,
           "both_wrong_diff": 226
@@ -221,6 +228,11 @@
         "flip_ci": [
           0.5838929047691053,
           0.6612045423141819
+        ],
+        "flip_rate_of_right": 1.0,
+        "flip_ci_of_right": [
+          0.9898331463342218,
+          1.0
         ],
         "fix_rate": 0.0,
         "mcnemar_p": 5.19770488282245e-113,
@@ -373,10 +385,34 @@
         "labels": 0,
         "train_min": null,
         "offtask": null,
-        "mcnemar_p_holm": 3.6383934179757147e-112
+        "mcnemar_p_holm": 3.6383934179757147e-112,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "fail",
+              "detail": "change -62.3% [-66.5%, -58.3%]"
+            },
+            "floor": {
+              "status": "fail",
+              "detail": "flips [58.4%, 66.1%] vs floor [1.1%, 3.5%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: heldout_wording, ambiguous_purpose, policy_affected, hard",
+              "per_slice": {
+                "heldout_wording": "fail",
+                "ambiguous_purpose": "fail",
+                "policy_affected": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R1-log": {
         "n": 600,
+        "old_right": 374,
         "counts": {
           "flip": 79,
           "both_right": 295,
@@ -395,6 +431,11 @@
         "flip_ci": [
           0.10693910596672464,
           0.1610806804467015
+        ],
+        "flip_rate_of_right": 0.21122994652406418,
+        "flip_ci_of_right": [
+          0.17290400964704186,
+          0.255427649154584
         ],
         "fix_rate": 0.24,
         "mcnemar_p": 1.6001084645897152e-05,
@@ -550,10 +591,34 @@
             "hi": 0.022
           }
         },
-        "mcnemar_p_holm": 8.000542322948576e-05
+        "mcnemar_p_holm": 8.000542322948576e-05,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "pass",
+              "detail": "change +10.8% [+6.2%, +15.5%]"
+            },
+            "floor": {
+              "status": "fail",
+              "detail": "flips [10.7%, 16.1%] vs floor [1.1%, 3.5%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: heldout_wording, ambiguous_purpose, policy_affected, hard",
+              "per_slice": {
+                "heldout_wording": "fail",
+                "ambiguous_purpose": "fail",
+                "policy_affected": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R2": {
         "n": 600,
+        "old_right": 374,
         "counts": {
           "both_right": 320,
           "both_wrong_same": 181,
@@ -572,6 +637,11 @@
         "flip_ci": [
           0.06963382183008099,
           0.1155827730011536
+        ],
+        "flip_rate_of_right": 0.1443850267379679,
+        "flip_ci_of_right": [
+          0.11237658184422167,
+          0.1836244424207435
         ],
         "fix_rate": 0.03166666666666667,
         "mcnemar_p": 5.0622659111780655e-05,
@@ -728,10 +798,34 @@
             "hi": 0.002
           }
         },
-        "mcnemar_p_holm": 0.00020249063644712262
+        "mcnemar_p_holm": 0.00020249063644712262,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "fail",
+              "detail": "change -5.8% [-8.7%, -3.2%]"
+            },
+            "floor": {
+              "status": "fail",
+              "detail": "flips [7.0%, 11.6%] vs floor [1.1%, 3.5%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: heldout_wording, ambiguous_purpose, policy_affected, hard",
+              "per_slice": {
+                "heldout_wording": "fail",
+                "ambiguous_purpose": "fail",
+                "policy_affected": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R2-KD": {
         "n": 600,
+        "old_right": 374,
         "counts": {
           "both_right": 322,
           "both_wrong_same": 179,
@@ -750,6 +844,11 @@
         "flip_ci": [
           0.06670240369849674,
           0.11188993580616254
+        ],
+        "flip_rate_of_right": 0.13903743315508021,
+        "flip_ci_of_right": [
+          0.10762878239398815,
+          0.17778579110804416
         ],
         "fix_rate": 0.03333333333333333,
         "mcnemar_p": 0.00020771603022674048,
@@ -906,10 +1005,34 @@
             "hi": 0.012
           }
         },
-        "mcnemar_p_holm": 0.0006231480906802214
+        "mcnemar_p_holm": 0.0006231480906802214,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "fail",
+              "detail": "change -5.3% [-8.2%, -3.0%]"
+            },
+            "floor": {
+              "status": "fail",
+              "detail": "flips [6.7%, 11.2%] vs floor [1.1%, 3.5%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: heldout_wording, ambiguous_purpose, policy_affected, hard",
+              "per_slice": {
+                "heldout_wording": "fail",
+                "ambiguous_purpose": "fail",
+                "policy_affected": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R3": {
         "n": 600,
+        "old_right": 374,
         "counts": {
           "both_right": 307,
           "both_wrong_same": 149,
@@ -928,6 +1051,11 @@
         "flip_ci": [
           0.08889497508919378,
           0.13937927936478045
+        ],
+        "flip_rate_of_right": 0.17914438502673796,
+        "flip_ci_of_right": [
+          0.14360320277728095,
+          0.22120975144674776
         ],
         "fix_rate": 0.04,
         "mcnemar_p": 7.348549184628524e-06,
@@ -1084,10 +1212,34 @@
             "hi": 0.018
           }
         },
-        "mcnemar_p_holm": 4.409129510777114e-05
+        "mcnemar_p_holm": 4.409129510777114e-05,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "fail",
+              "detail": "change -7.2% [-10.2%, -4.3%]"
+            },
+            "floor": {
+              "status": "fail",
+              "detail": "flips [8.9%, 13.9%] vs floor [1.1%, 3.5%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: heldout_wording, ambiguous_purpose, policy_affected, hard",
+              "per_slice": {
+                "heldout_wording": "fail",
+                "ambiguous_purpose": "fail",
+                "policy_affected": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R4": {
         "n": 600,
+        "old_right": 374,
         "counts": {
           "both_right": 308,
           "both_wrong_same": 138,
@@ -1106,6 +1258,11 @@
         "flip_ci": [
           0.08740186474759913,
           0.1375602620430874
+        ],
+        "flip_rate_of_right": 0.17647058823529413,
+        "flip_ci_of_right": [
+          0.14118065804416408,
+          0.2183390707983982
         ],
         "fix_rate": 0.07833333333333334,
         "mcnemar_p": 0.0899543329449645,
@@ -1262,10 +1419,34 @@
             "hi": 0.022
           }
         },
-        "mcnemar_p_holm": 0.179908665889929
+        "mcnemar_p_holm": 0.179908665889929,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "borderline",
+              "detail": "change -3.2% [-6.8%, +0.2%]"
+            },
+            "floor": {
+              "status": "fail",
+              "detail": "flips [8.7%, 13.8%] vs floor [1.1%, 3.5%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: heldout_wording, ambiguous_purpose, policy_affected, hard",
+              "per_slice": {
+                "heldout_wording": "fail",
+                "ambiguous_purpose": "fail",
+                "policy_affected": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R4-rand": {
         "n": 600,
+        "old_right": 374,
         "counts": {
           "both_right": 321,
           "both_wrong_same": 144,
@@ -1284,6 +1465,11 @@
         "flip_ci": [
           0.06816693228172024,
           0.11373753488622668
+        ],
+        "flip_rate_of_right": 0.14171122994652408,
+        "flip_ci_of_right": [
+          0.1100006126873275,
+          0.18070718619617124
         ],
         "fix_rate": 0.06333333333333334,
         "mcnemar_p": 0.14179337454474714,
@@ -1433,7 +1619,30 @@
         "labels": 200,
         "train_min": 24.41,
         "offtask": null,
-        "mcnemar_p_holm": 0.179908665889929
+        "mcnemar_p_holm": 0.179908665889929,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "borderline",
+              "detail": "change -2.5% [-5.5%, +0.3%]"
+            },
+            "floor": {
+              "status": "fail",
+              "detail": "flips [6.8%, 11.4%] vs floor [1.1%, 3.5%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: heldout_wording, ambiguous_purpose, policy_affected, hard",
+              "per_slice": {
+                "heldout_wording": "fail",
+                "ambiguous_purpose": "fail",
+                "policy_affected": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       }
     },
     "R0b_300": {
@@ -1501,6 +1710,7 @@
     "models": {
       "A_prime": {
         "n": 200,
+        "old_right": 67,
         "counts": {
           "both_right": 59,
           "both_wrong_diff": 109,
@@ -1519,6 +1729,11 @@
         "flip_ci": [
           0.020405632066152306,
           0.07693206820093293
+        ],
+        "flip_rate_of_right": 0.11940298507462686,
+        "flip_ci_of_right": [
+          0.061762325335044804,
+          0.2183202583807222
         ],
         "fix_rate": 0.015,
         "mcnemar_p": 0.2265625,
@@ -1660,6 +1875,7 @@
       },
       "R0a": {
         "n": 200,
+        "old_right": 67,
         "counts": {
           "flip": 67,
           "both_wrong_diff": 133
@@ -1675,6 +1891,11 @@
         "flip_ci": [
           0.2732408697841632,
           0.40297808792033485
+        ],
+        "flip_rate_of_right": 1.0,
+        "flip_ci_of_right": [
+          0.9457738606086981,
+          0.9999999999999998
         ],
         "fix_rate": 0.0,
         "mcnemar_p": 1.3552527156068805e-20,
@@ -1839,10 +2060,32 @@
         "labels": 0,
         "train_min": null,
         "offtask": null,
-        "mcnemar_p_holm": 9.486769009248164e-20
+        "mcnemar_p_holm": 9.486769009248164e-20,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "fail",
+              "detail": "change -33.5% [-40.0%, -27.0%]"
+            },
+            "floor": {
+              "status": "fail",
+              "detail": "flips [27.3%, 40.3%] vs floor [2.0%, 7.7%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: new_template, hard",
+              "per_slice": {
+                "new_template": "fail",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R1-log": {
         "n": 200,
+        "old_right": 67,
         "counts": {
           "flip": 12,
           "fix": 83,
@@ -1861,6 +2104,11 @@
         "flip_ci": [
           0.03465219425433187,
           0.1019316929576627
+        ],
+        "flip_rate_of_right": 0.1791044776119403,
+        "flip_ci_of_right": [
+          0.10553591339881956,
+          0.28747489247918
         ],
         "fix_rate": 0.415,
         "mcnemar_p": 3.211393990185144e-14,
@@ -2009,10 +2257,32 @@
             "hi": 0.022
           }
         },
-        "mcnemar_p_holm": 1.9268363941110864e-13
+        "mcnemar_p_holm": 1.9268363941110864e-13,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "pass",
+              "detail": "change +35.5% [+28.0%, +43.5%]"
+            },
+            "floor": {
+              "status": "pass",
+              "detail": "flips [3.5%, 10.2%] vs floor [2.0%, 7.7%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: new_template, hard",
+              "per_slice": {
+                "new_template": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R2": {
         "n": 200,
+        "old_right": 67,
         "counts": {
           "flip": 13,
           "both_wrong_diff": 101,
@@ -2031,6 +2301,11 @@
         "flip_ci": [
           0.03837635464915299,
           0.10801907929906895
+        ],
+        "flip_rate_of_right": 0.19402985074626866,
+        "flip_ci_of_right": [
+          0.1170517391641159,
+          0.3041911222544419
         ],
         "fix_rate": 0.03,
         "mcnemar_p": 0.1670684814453125,
@@ -2181,10 +2456,32 @@
             "hi": 0.002
           }
         },
-        "mcnemar_p_holm": 0.334136962890625
+        "mcnemar_p_holm": 0.334136962890625,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "borderline",
+              "detail": "change -3.5% [-7.5%, +1.0%]"
+            },
+            "floor": {
+              "status": "pass",
+              "detail": "flips [3.8%, 10.8%] vs floor [2.0%, 7.7%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: new_template, hard",
+              "per_slice": {
+                "new_template": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R2-KD": {
         "n": 200,
+        "old_right": 67,
         "counts": {
           "flip": 13,
           "both_wrong_diff": 100,
@@ -2203,6 +2500,11 @@
         "flip_ci": [
           0.03837635464915299,
           0.10801907929906895
+        ],
+        "flip_rate_of_right": 0.19402985074626866,
+        "flip_ci_of_right": [
+          0.1170517391641159,
+          0.3041911222544419
         ],
         "fix_rate": 0.03,
         "mcnemar_p": 0.1670684814453125,
@@ -2353,10 +2655,32 @@
             "hi": 0.012
           }
         },
-        "mcnemar_p_holm": 0.334136962890625
+        "mcnemar_p_holm": 0.334136962890625,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "borderline",
+              "detail": "change -3.5% [-7.5%, +1.0%]"
+            },
+            "floor": {
+              "status": "pass",
+              "detail": "flips [3.8%, 10.8%] vs floor [2.0%, 7.7%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: new_template, hard",
+              "per_slice": {
+                "new_template": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R3": {
         "n": 200,
+        "old_right": 67,
         "counts": {
           "flip": 16,
           "both_wrong_diff": 107,
@@ -2375,6 +2699,11 @@
         "flip_ci": [
           0.049840585889759974,
           0.12598948826714396
+        ],
+        "flip_rate_of_right": 0.23880597014925373,
+        "flip_ci_of_right": [
+          0.1526813904849293,
+          0.353257637555303
         ],
         "fix_rate": 0.03,
         "mcnemar_p": 0.052478790283203125,
@@ -2528,10 +2857,32 @@
             "hi": 0.018
           }
         },
-        "mcnemar_p_holm": 0.15743637084960938
+        "mcnemar_p_holm": 0.15743637084960938,
+        "verdict": {
+          "verdict": "BLOCK",
+          "checks": {
+            "accuracy": {
+              "status": "fail",
+              "detail": "change -5.0% [-9.5%, -0.5%]"
+            },
+            "floor": {
+              "status": "pass",
+              "detail": "flips [5.0%, 12.6%] vs floor [2.0%, 7.7%]"
+            },
+            "slices": {
+              "status": "fail",
+              "detail": "over 5%: new_template, hard",
+              "per_slice": {
+                "new_template": "borderline",
+                "hard": "fail"
+              }
+            }
+          }
+        }
       },
       "R4": {
         "n": 200,
+        "old_right": 67,
         "counts": {
           "flip": 12,
           "fix": 64,
@@ -2550,6 +2901,11 @@
         "flip_ci": [
           0.03465219425433187,
           0.1019316929576627
+        ],
+        "flip_rate_of_right": 0.1791044776119403,
+        "flip_ci_of_right": [
+          0.10553591339881956,
+          0.28747489247918
         ],
         "fix_rate": 0.32,
         "mcnemar_p": 1.0023457813247953e-09,
@@ -2699,10 +3055,32 @@
             "hi": 0.022
           }
         },
-        "mcnemar_p_holm": 5.011728906623976e-09
+        "mcnemar_p_holm": 5.011728906623976e-09,
+        "verdict": {
+          "verdict": "REVIEW",
+          "checks": {
+            "accuracy": {
+              "status": "pass",
+              "detail": "change +26.0% [+18.5%, +34.0%]"
+            },
+            "floor": {
+              "status": "pass",
+              "detail": "flips [3.5%, 10.2%] vs floor [2.0%, 7.7%]"
+            },
+            "slices": {
+              "status": "borderline",
+              "detail": "over 5%: new_template, hard",
+              "per_slice": {
+                "new_template": "borderline",
+                "hard": "borderline"
+              }
+            }
+          }
+        }
       },
       "R4-rand": {
         "n": 200,
+        "old_right": 67,
         "counts": {
           "flip": 10,
           "fix": 56,
@@ -2721,6 +3099,11 @@
         "flip_ci": [
           0.02738264560076393,
           0.08957814813877599
+        ],
+        "flip_rate_of_right": 0.14925373134328357,
+        "flip_ci_of_right": [
+          0.08314273433779819,
+          0.2534039604590851
         ],
         "fix_rate": 0.28,
         "mcnemar_p": 6.901424055611068e-09,
@@ -2860,7 +3243,28 @@
         "labels": 200,
         "train_min": 24.41,
         "offtask": null,
-        "mcnemar_p_holm": 2.760569622244427e-08
+        "mcnemar_p_holm": 2.760569622244427e-08,
+        "verdict": {
+          "verdict": "REVIEW",
+          "checks": {
+            "accuracy": {
+              "status": "pass",
+              "detail": "change +23.0% [+16.0%, +30.5%]"
+            },
+            "floor": {
+              "status": "pass",
+              "detail": "flips [2.7%, 9.0%] vs floor [2.0%, 7.7%]"
+            },
+            "slices": {
+              "status": "borderline",
+              "detail": "over 5%: new_template, hard",
+              "per_slice": {
+                "new_template": "borderline",
+                "hard": "borderline"
+              }
+            }
+          }
+        }
       }
     }
   }

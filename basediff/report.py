@@ -10,6 +10,7 @@ from pathlib import Path
 from basediff.eval.diff import diff_files
 from basediff.eval.stats import holm, paired_bootstrap
 from basediff.eval.task import graded_rows, summarize
+from basediff.eval.verdict import verdict
 
 MODELS = ["A_prime", "R0a", "R1-log", "R2", "R2-KD", "R3", "R4", "R4-rand"]
 LABELS = {"A_prime": 0, "R0a": 0, "R0b": 0, "R1-log": 1500, "R2": 0, "R2-KD": 0, "R3": 0, "R4": 200, "R4-rand": 200}
@@ -62,6 +63,10 @@ def main():
         ps = {m: d["mcnemar_p"] for m, d in s["models"].items() if m != "A_prime"}
         for m, p in holm(ps).items():
             s["models"][m]["mcnemar_p_holm"] = p
+        floor = s["models"].get("A_prime")
+        for m, d in s["models"].items():
+            if m != "A_prime":
+                d["verdict"] = verdict(d, floor)
         summary[split] = s
     (out / "summary.json").write_text(json.dumps(summary, indent=2, default=list))
 
@@ -72,8 +77,8 @@ def main():
                   f"Old specialist A: all-fields-correct {s['A']['all_correct']:.1%} (n={s['A']['n']}). "
                   f"Seed-noise floor (A vs A'): flips {floor.get('flip_rate', float('nan')):.1%} "
                   f"[{floor.get('flip_ci', (float('nan'),) * 2)[0]:.1%}, {floor.get('flip_ci', (float('nan'),) * 2)[1]:.1%}].", "",
-                  "| model | labels | acc | Δacc vs A [95% CI] | flips [95% CI] | fixes | McNemar p (Holm) | inherited errors | policy-slice acc | train min |",
-                  "|---|---|---|---|---|---|---|---|---|---|"]
+                  "| model | labels | acc | Δacc vs A [95% CI] | flips [95% CI] | fixes | McNemar p (Holm) | inherited errors | policy-slice acc | train min | verdict |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|"]
         for m, d in s["models"].items():
             pol = d["slices"].get("policy_affected", {})
             lines.append(
@@ -82,7 +87,8 @@ def main():
                 f"[{d['flip_ci'][0]:.1%}, {d['flip_ci'][1]:.1%}] | {d['fix_rate']:.1%} | "
                 f"{d.get('mcnemar_p_holm', d['mcnemar_p']):.3g} | {d['inherited']:.0%} | "
                 f"{pol.get('new_acc', float('nan')):.0%} (A {pol.get('old_acc', float('nan')):.0%}, n={pol.get('n', 0)}) | "
-                f"{d['train_min'] if d['train_min'] is not None else '-'} |")
+                f"{d['train_min'] if d['train_min'] is not None else '-'} | "
+                f"{d['verdict']['verdict'] if 'verdict' in d else 'floor'} |")
         if "R0b_300" in s:
             r = s["R0b_300"]
             lines.append(f"\nR0b (3-shot, first 300 test_id rows): {r['acc']:.1%} vs A {r['A_acc_same_rows']:.1%} on the same rows "
