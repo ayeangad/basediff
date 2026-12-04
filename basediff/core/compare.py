@@ -28,7 +28,7 @@ def _slices_of(row: dict, slice_by: list[str]) -> dict[str, bool]:
 def unwrap(v):
     """The answer inside a provider response object, if `v` is one: OpenAI chat completions
     (choices[0].message: tool calls if any, else content), OpenAI Responses (output_text)
-    and Anthropic messages (text blocks, or tool_use blocks as calls). Anything else as is."""
+    and content-block messages (text blocks, or tool_use blocks as calls). Anything else as is."""
     if not isinstance(v, dict):
         return v
     if isinstance(v.get("choices"), list) and v["choices"]:

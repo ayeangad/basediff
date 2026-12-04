@@ -314,7 +314,7 @@ def test_given_scores_with_only_id_and_correct(tmp_path, capsys):
     assert line.startswith("accuracy       old 80.0%  new 90.0%")
 
 
-def test_openai_and_anthropic_response_objects_are_unwrapped(tmp_path, capsys):
+def test_provider_response_objects_are_unwrapped(tmp_path, capsys):
     f = _qa(tmp_path)
     oai = write(tmp_path / "oai.jsonl", [{"id": f"q{i}", "response": {"choices": [{"message": {"role": "assistant", "content": p}}]}}
                                          for i, p in enumerate(OLD)])

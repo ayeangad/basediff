@@ -62,7 +62,7 @@ basediff compare old.jsonl new.jsonl --gold gold.jsonl
 - **Keys:** detected and printed on the first line: gold from `gold`, `expected`, `label`, `target`, `answer`, `output`; predictions from `pred`, `prediction`, `response`, `completion`, `output`, `answer`, `raw`, `text`, `content`. Override with `--gold-key` and `--pred-key`.
 - **No gold file:** gold can be a column in the old model's file.
 - **One file with both models:** `basediff compare both.jsonl` reads columns `old` and `new` (or `--old-key base --new-key tuned`).
-- **Provider responses:** a saved OpenAI chat completion or Responses object, or an Anthropic message, is unwrapped to its text (or its tool calls).
+- **Provider responses:** a saved OpenAI chat completion or Responses object, or a message made of content blocks (`{"type": "message", "content": [...]}`), is unwrapped to its text (or its tool calls).
 - **Already scored:** rows with `id` and `correct` (true/false; from an LLM judge, unit tests or human review) work with `--scorer given`; no gold or answer column needed.
 - **In the terminal:** the first 3 broken items are printed with expected, old and new answers (`--show N`, `--show 0` to hide); `--html` shows all of them.
 
