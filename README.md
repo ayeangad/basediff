@@ -13,7 +13,7 @@ Everything ran on a laptop (GTX 1650 Ti, 4 GB) for $0.
 
 ## Results
 
-Task: extract 7 fields from messy synthetic payments-ops tickets. The old specialist runs on Qwen2.5-0.5B; every rebuild runs on Qwen3-0.6B. After launch, one risk rule changed (threshold 50k → 25k) and new ticket formats appeared. Comparisons are paired, with 95% CIs. Full tables: [`results/table.md`](results/table.md). Write-up: [`docs/MORNING_REPORT.md`](docs/MORNING_REPORT.md).
+Task: extract 7 fields from messy synthetic payments-ops tickets. The old specialist runs on Qwen2.5-0.5B; every rebuild runs on Qwen3-0.6B. After launch, one risk rule changed (threshold 50k → 25k) and new ticket formats appeared. Comparisons are paired, with 95% CIs. Full tables: [`results/table.md`](results/table.md). Write-up: [`docs/REPORT.md`](docs/REPORT.md).
 
 **test_id (600 tickets).** The old specialist scores 62.3%. Retraining it with another seed flips 2.0% of tickets, which is the noise floor.
 

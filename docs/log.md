@@ -107,7 +107,7 @@ Written before the overnight run. Committed and tagged `prereg` together with th
 
 These are descriptive pipeline facts, not pre-registered hypotheses.
 
-**F2 (queue finished 2026-10-19 10:08; `results/table.md`, `results/summary.json`):** the full results and the hypothesis scorecard are in `docs/MORNING_REPORT.md`. Headlines:
+**F2 (queue finished 2026-10-19 10:08; `results/table.md`, `results/summary.json`):** the full results and the hypothesis scorecard are in `docs/REPORT.md`. Headlines:
 - R1-log is +10.8 points on test_id but has 13.2% negative flips, against a 2.0% seed floor.
 - Log-only rebuilds score below A and copy ~80% of its errors.
 - 200 labels recover 73% of the full relabel's gain on new formats.
