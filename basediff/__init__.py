@@ -1,6 +1,7 @@
-"""basediff: what breaks when a fine-tuned specialist moves to a new base model.
+"""basediff: compare an old and a new model example by example.
 
-Rebuild recipes, a per-example migration diff (fixes, negative flips, copied errors,
-per-slice changes against a seed-noise floor) and a SHIP / REVIEW / BLOCK verdict.
+`basediff compare` (basediff.core): which items that worked stop working, whether that
+is more than noise, and a SHIP / REVIEW / BLOCK verdict. Standard library only.
+The rest of the package is the payments case study (needs basediff[study]).
 """
-__version__ = "0.1.0"
+__version__ = "0.2.0"
