@@ -1,6 +1,6 @@
 """Command line: `basediff diff | report | data`.
 
-    basediff diff --old OLD.preds.jsonl --new NEW.preds.jsonl --gold GOLD.jsonl [--out diff.json]
+    basediff diff --old OLD.preds.jsonl --new NEW.preds.jsonl --gold GOLD.jsonl [--floor OLD_SEED2.preds.jsonl] [--out diff.json]
     basediff report                      # rebuild results/ from saved predictions
     basediff data --out data --seed 0    # regenerate the synthetic task
 """
@@ -12,7 +12,10 @@ from pathlib import Path
 
 def _diff(a) -> int:
     from basediff.eval.diff import diff_files
+    from basediff.eval.verdict import verdict
     d = diff_files(a.old, a.new, a.gold)
+    floor = diff_files(a.old, a.floor, a.gold) if a.floor else None
+    d["verdict"] = verdict(d, floor)
     if a.out:
         Path(a.out).write_text(json.dumps(d, indent=2))
     c = d["counts"]
@@ -26,6 +29,10 @@ def _diff(a) -> int:
     print(f"McNemar p      {d['mcnemar_p']:.3g}")
     for name, s in d["slices"].items():
         print(f"  slice {name:<18} n={s['n']:<4} broken {s['flips']:<3} ({s['flip_rate']:.1%})")
+    v = d["verdict"]
+    print(f"verdict        {v['verdict']}")
+    for name, c in v["checks"].items():
+        print(f"  {name:<9} {c['status']:<10} {c['detail']}")
     return 0
 
 
@@ -48,6 +55,7 @@ def main(argv=None) -> int:
     d.add_argument("--old", required=True)
     d.add_argument("--new", required=True)
     d.add_argument("--gold", required=True)
+    d.add_argument("--floor", help="the old recipe retrained with another seed: gives the seed-noise floor")
     d.add_argument("--out")
     d.set_defaults(fn=_diff)
     r = sub.add_parser("report", help="rebuild results/ from saved predictions")
