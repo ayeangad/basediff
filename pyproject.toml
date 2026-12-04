@@ -4,6 +4,7 @@ version = "0.2.0"
 description = "Compare an old and a new model example by example: what broke, what got fixed, and a SHIP / REVIEW / BLOCK verdict"
 readme = "README.md"
 requires-python = ">=3.11"
+license = {text = "MIT"}
 # `basediff compare` needs only the standard library; the payments study needs [study]
 dependencies = []
 

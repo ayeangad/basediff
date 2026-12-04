@@ -177,3 +177,7 @@ This builds on, and does not claim novelty over:
 - negative flips in model updates: Yan et al. (CVPR 2021), Xie et al. (ACL 2021), Apple's MUSCLE (arXiv 2407.09435).
 
 What's new here: a per-example audit that compares practical rebuild recipes on production logs, with copied-error measurement and a seed-noise floor.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
