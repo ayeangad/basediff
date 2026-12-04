@@ -1,0 +1,400 @@
+{"id": 0, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 1, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 2, "input": "Remind me to call mom in 7 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 3, "input": "Convert 72\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 72, "from": "F", "to": "C"}}]}
+{"id": 4, "input": "Remind me to call mom in 9 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 5, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 6, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 7, "input": "Remind me to call mom in 9 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 8, "input": "Remind me to call mom in 5 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 9, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 10, "input": "Convert 85\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 85, "from": "F", "to": "C"}}]}
+{"id": 11, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 12, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 13, "input": "Remind me to call mom in 9 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 14, "input": "Weather in Jaipur and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 15, "input": "Remind me to call mom in 1 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 16, "input": "Remind me to call mom in 2 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 17, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 18, "input": "Remind me to call mom in 6 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 6}}]}
+{"id": 19, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 20, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 21, "input": "Remind me to call mom in 4 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 22, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 23, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 24, "input": "Convert 56\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 56, "from": "F", "to": "C"}}]}
+{"id": 25, "input": "Convert 95\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 95, "from": "F", "to": "C"}}]}
+{"id": 26, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 27, "input": "Remind me to call mom in 10 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 28, "input": "Remind me to call mom in 8 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 29, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 30, "input": "Convert 68\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 68, "from": "F", "to": "C"}}]}
+{"id": 31, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 32, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 33, "input": "Remind me to call mom in 8 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 34, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 35, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 36, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 37, "input": "Remind me to call mom in 12 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 38, "input": "Remind me to call mom in 9 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 39, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 40, "input": "Remind me to call mom in 10 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 41, "input": "Convert 81\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 81, "from": "F", "to": "C"}}]}
+{"id": 42, "input": "Convert 70\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 70, "from": "F", "to": "C"}}]}
+{"id": 43, "input": "Remind me to call mom in 8 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 44, "input": "Remind me to call mom in 4 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 45, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 46, "input": "Convert 95\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 95, "from": "F", "to": "C"}}]}
+{"id": 47, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 48, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 49, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 50, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 51, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 52, "input": "Remind me to call mom in 1 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 53, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 54, "input": "Remind me to call mom in 7 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 55, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 56, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 57, "input": "Remind me to call mom in 4 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 58, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 59, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 60, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 61, "input": "Remind me to call mom in 10 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 62, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 63, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 64, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 65, "input": "Convert 61\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 61, "from": "F", "to": "C"}}]}
+{"id": 66, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 67, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 68, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 69, "input": "Convert 96\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 96, "from": "F", "to": "C"}}]}
+{"id": 70, "input": "Weather in Bengaluru and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 71, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 72, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 73, "input": "Convert 57\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 57, "from": "F", "to": "C"}}]}
+{"id": 74, "input": "Remind me to call mom in 11 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 75, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 76, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 77, "input": "Remind me to call mom in 11 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 78, "input": "Convert 103\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 103, "from": "F", "to": "C"}}]}
+{"id": 79, "input": "Convert 85\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 85, "from": "F", "to": "C"}}]}
+{"id": 80, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 81, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 82, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 83, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 84, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 85, "input": "Remind me to call mom in 11 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 86, "input": "Convert 95\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 95, "from": "F", "to": "C"}}]}
+{"id": 87, "input": "Convert 97\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
+{"id": 88, "input": "Weather in Mumbai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 89, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 90, "input": "Convert 65\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 65, "from": "F", "to": "C"}}]}
+{"id": 91, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 92, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 93, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 94, "input": "Remind me to call mom in 11 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 95, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 96, "input": "Weather in Mumbai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 97, "input": "Convert 78\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 78, "from": "F", "to": "C"}}]}
+{"id": 98, "input": "Remind me to call mom in 9 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 99, "input": "Remind me to call mom in 1 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 100, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 101, "input": "Convert 53\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 53, "from": "F", "to": "C"}}]}
+{"id": 102, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 103, "input": "Remind me to call mom in 12 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 104, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 105, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 106, "input": "Convert 63\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
+{"id": 107, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 108, "input": "Remind me to call mom in 4 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 109, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 110, "input": "Convert 94\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 94, "from": "F", "to": "C"}}]}
+{"id": 111, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 112, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 113, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 114, "input": "Convert 101\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 101, "from": "F", "to": "C"}}]}
+{"id": 115, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 116, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 117, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 118, "input": "Convert 52\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
+{"id": 119, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 120, "input": "Convert 73\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 73, "from": "F", "to": "C"}}]}
+{"id": 121, "input": "Remind me to call mom in 12 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 122, "input": "Remind me to call mom in 12 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 123, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 124, "input": "Convert 63\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
+{"id": 125, "input": "Weather in Chennai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
+{"id": 126, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 127, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 128, "input": "Convert 100\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 100, "from": "F", "to": "C"}}]}
+{"id": 129, "input": "Convert 71\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 71, "from": "F", "to": "C"}}]}
+{"id": 130, "input": "Remind me to call mom in 1 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 131, "input": "Convert 59\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 59, "from": "F", "to": "C"}}]}
+{"id": 132, "input": "Remind me to call mom in 6 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 6}}]}
+{"id": 133, "input": "Weather in Bengaluru and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 134, "input": "Convert 80\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
+{"id": 135, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 136, "input": "Convert 104\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 104, "from": "F", "to": "C"}}]}
+{"id": 137, "input": "Remind me to call mom in 5 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 138, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 139, "input": "Convert 56\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 56, "from": "F", "to": "C"}}]}
+{"id": 140, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 141, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 142, "input": "Convert 80\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
+{"id": 143, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 144, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 145, "input": "Convert 97\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
+{"id": 146, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 147, "input": "Remind me to call mom in 11 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 148, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 149, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 150, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 151, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 152, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 153, "input": "Remind me to call mom in 8 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 154, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 155, "input": "Weather in Mumbai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 156, "input": "Convert 66\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 66, "from": "F", "to": "C"}}]}
+{"id": 157, "input": "Remind me to call mom in 7 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 158, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 159, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 160, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 161, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 162, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 163, "input": "Convert 91\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 91, "from": "F", "to": "C"}}]}
+{"id": 164, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 165, "input": "Remind me to call mom in 2 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 166, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 167, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 168, "input": "Remind me to call mom in 2 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 169, "input": "Remind me to call mom in 3 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 170, "input": "Remind me to call mom in 11 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 171, "input": "Weather in Jaipur and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 172, "input": "Convert 81\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 81, "from": "F", "to": "C"}}]}
+{"id": 173, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 174, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 175, "input": "Convert 52\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
+{"id": 176, "input": "Remind me to call mom in 5 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 177, "input": "Remind me to call mom in 7 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 178, "input": "Remind me to call mom in 12 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 179, "input": "Weather in Mumbai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 180, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 181, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 182, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 183, "input": "Convert 98\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 98, "from": "F", "to": "C"}}]}
+{"id": 184, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 185, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 186, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 187, "input": "Remind me to call mom in 9 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 188, "input": "Remind me to call mom in 10 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 189, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 190, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 191, "input": "Convert 102\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 102, "from": "F", "to": "C"}}]}
+{"id": 192, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 193, "input": "Remind me to call mom in 1 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 194, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 195, "input": "Convert 71\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 71, "from": "F", "to": "C"}}]}
+{"id": 196, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 197, "input": "Convert 99\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 99, "from": "F", "to": "C"}}]}
+{"id": 198, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 199, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 200, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 201, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 202, "input": "Convert 52\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
+{"id": 203, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 204, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 205, "input": "Remind me to call mom in 11 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 206, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 207, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 208, "input": "Remind me to call mom in 7 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 209, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 210, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 211, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 212, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 213, "input": "Convert 94\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 94, "from": "F", "to": "C"}}]}
+{"id": 214, "input": "Remind me to call mom in 4 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 215, "input": "Weather in Jaipur and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 216, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 217, "input": "Remind me to call mom in 10 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 218, "input": "Convert 93\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 93, "from": "F", "to": "C"}}]}
+{"id": 219, "input": "Remind me to call mom in 3 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 220, "input": "Weather in Chennai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
+{"id": 221, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 222, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 223, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 224, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 225, "input": "Convert 52\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
+{"id": 226, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 227, "input": "Convert 83\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 228, "input": "Remind me to call mom in 4 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 229, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 230, "input": "Remind me to call mom in 2 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 231, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 232, "input": "Remind me to call mom in 2 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 233, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 234, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 235, "input": "Weather in Bengaluru and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 236, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 237, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 238, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 239, "input": "Convert 55\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 55, "from": "F", "to": "C"}}]}
+{"id": 240, "input": "Convert 57\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 57, "from": "F", "to": "C"}}]}
+{"id": 241, "input": "Convert 72\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 72, "from": "F", "to": "C"}}]}
+{"id": 242, "input": "Convert 50\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 50, "from": "F", "to": "C"}}]}
+{"id": 243, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 244, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 245, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 246, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 247, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 248, "input": "Convert 88\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 88, "from": "F", "to": "C"}}]}
+{"id": 249, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 250, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 251, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 252, "input": "Convert 58\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 58, "from": "F", "to": "C"}}]}
+{"id": 253, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 254, "input": "Convert 80\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
+{"id": 255, "input": "Convert 85\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 85, "from": "F", "to": "C"}}]}
+{"id": 256, "input": "Convert 87\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 87, "from": "F", "to": "C"}}]}
+{"id": 257, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 258, "input": "Remind me to call mom in 3 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 259, "input": "Weather in Bengaluru and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 260, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 261, "input": "Convert 65\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 65, "from": "F", "to": "C"}}]}
+{"id": 262, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 263, "input": "Convert 92\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 92, "from": "F", "to": "C"}}]}
+{"id": 264, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 265, "input": "Remind me to call mom in 7 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 266, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 267, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 268, "input": "Convert 97\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
+{"id": 269, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 270, "input": "Convert 55\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 55, "from": "F", "to": "C"}}]}
+{"id": 271, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 272, "input": "Convert 74\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 74, "from": "F", "to": "C"}}]}
+{"id": 273, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 274, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 275, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 276, "input": "Convert 80\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
+{"id": 277, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 278, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 279, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 280, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 281, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 282, "input": "Weather in Bengaluru and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 283, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 284, "input": "Convert 72\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 72, "from": "F", "to": "C"}}]}
+{"id": 285, "input": "Weather in Mumbai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 286, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 287, "input": "Convert 103\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 103, "from": "F", "to": "C"}}]}
+{"id": 288, "input": "Weather in Jaipur and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 289, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 290, "input": "Convert 99\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 99, "from": "F", "to": "C"}}]}
+{"id": 291, "input": "Convert 77\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 77, "from": "F", "to": "C"}}]}
+{"id": 292, "input": "Weather in Mumbai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 293, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 294, "input": "Remind me to call mom in 5 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 295, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 296, "input": "Convert 50\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 50, "from": "F", "to": "C"}}]}
+{"id": 297, "input": "Convert 83\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 298, "input": "Remind me to call mom in 8 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 299, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 300, "input": "Convert 105\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 105, "from": "F", "to": "C"}}]}
+{"id": 301, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 302, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 303, "input": "Convert 84\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 84, "from": "F", "to": "C"}}]}
+{"id": 304, "input": "Convert 83\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 305, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 306, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 307, "input": "Convert 83\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 308, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 309, "input": "Remind me to call mom in 7 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 310, "input": "Remind me to call mom in 12 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 311, "input": "Convert 78\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 78, "from": "F", "to": "C"}}]}
+{"id": 312, "input": "Convert 60\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 60, "from": "F", "to": "C"}}]}
+{"id": 313, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 314, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 315, "input": "Remind me to call mom in 3 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 316, "input": "Remind me to call mom in 6 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 6}}]}
+{"id": 317, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 318, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 319, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 320, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 321, "input": "Weather in Chennai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
+{"id": 322, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 323, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 324, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 325, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 326, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 327, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 328, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 329, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 330, "input": "Remind me to call mom in 5 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 331, "input": "Convert 59\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 59, "from": "F", "to": "C"}}]}
+{"id": 332, "input": "Remind me to call mom in 4 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 333, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 334, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 335, "input": "Weather in Bengaluru and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 336, "input": "Convert 91\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 91, "from": "F", "to": "C"}}]}
+{"id": 337, "input": "Weather in Bengaluru and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 338, "input": "Weather in Bengaluru and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 339, "input": "Remind me to call mom in 3 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 340, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 341, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 342, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 343, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 344, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 345, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 346, "input": "Remind me to call mom in 7 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 347, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 348, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 349, "input": "Convert 97\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
+{"id": 350, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 351, "input": "Remind me to call mom in 10 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 352, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 353, "input": "Convert 79\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 79, "from": "F", "to": "C"}}]}
+{"id": 354, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 355, "input": "Remind me to call mom in 8 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 356, "input": "Convert 63\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
+{"id": 357, "input": "Convert 52\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
+{"id": 358, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 359, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 360, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 361, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 362, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 363, "input": "What's the weather in Kolkata?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 364, "input": "Remind me to call mom in 8 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 365, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 366, "input": "Remind me to call mom in 10 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 367, "input": "What's the weather in Lucknow?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 368, "input": "Convert 70\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 70, "from": "F", "to": "C"}}]}
+{"id": 369, "input": "Convert 83\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 370, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 371, "input": "Convert 63\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
+{"id": 372, "input": "Remind me to call mom in 4 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 373, "input": "What's the weather in Chennai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 374, "input": "Convert 83\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 375, "input": "Weather in Chennai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
+{"id": 376, "input": "Weather in Lucknow and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 377, "input": "What's the weather in Pune?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 378, "input": "Convert 50\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 50, "from": "F", "to": "C"}}]}
+{"id": 379, "input": "Weather in Jaipur and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 380, "input": "Weather in Pune and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 381, "input": "Weather in Jaipur and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 382, "input": "Weather in Jaipur and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 383, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 384, "input": "What's the weather in Delhi?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 385, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 386, "input": "Weather in Delhi and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 387, "input": "Weather in Mumbai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 388, "input": "Weather in Kolkata and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 389, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 390, "input": "What's the weather in Jaipur?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 391, "input": "What's the weather in Bengaluru?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 392, "input": "Convert 70\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 70, "from": "F", "to": "C"}}]}
+{"id": 393, "input": "Weather in Mumbai and the local time there?", "kind": "multi", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 394, "input": "Remind me to call mom in 10 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 395, "input": "Remind me to call mom in 12 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 396, "input": "Convert 82\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 82, "from": "F", "to": "C"}}]}
+{"id": 397, "input": "Remind me to call mom in 9 hours", "kind": "reminder", "gold": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 398, "input": "Convert 64\u00b0F to Celsius", "kind": "convert", "gold": [{"name": "convert_temperature", "arguments": {"value": 64, "from": "F", "to": "C"}}]}
+{"id": 399, "input": "What's the weather in Mumbai?", "kind": "weather", "gold": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}

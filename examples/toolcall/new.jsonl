@@ -1,0 +1,400 @@
+{"id": 0, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 1, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 2, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 3, "pred": [{"name": "convert_temperature", "arguments": {"value": 72, "from": "F", "to": "C"}}]}
+{"id": 4, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 5, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 6, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 7, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 8, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 9, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 10, "pred": [{"name": "convert_temperature", "arguments": {"value": 85, "from": "F", "to": "C"}}]}
+{"id": 11, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 12, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 13, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 14, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 15, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 16, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 17, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 18, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 6}}]}
+{"id": 19, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 20, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 21, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 22, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 23, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 24, "pred": [{"name": "convert_temperature", "arguments": {"value": 56, "from": "F", "to": "C"}}]}
+{"id": 25, "pred": [{"name": "convert_temperature", "arguments": {"value": 95, "from": "F", "to": "C"}}]}
+{"id": 26, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 27, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 28, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 29, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 30, "pred": [{"name": "convert_temperature", "arguments": {"value": 68, "from": "F", "to": "C"}}]}
+{"id": 31, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 32, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 33, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 34, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 35, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 36, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 37, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 38, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 39, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 40, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 41, "pred": [{"name": "convert_temperature", "arguments": {"value": 81, "from": "F", "to": "C"}}]}
+{"id": 42, "pred": [{"name": "convert_temperature", "arguments": {"value": 70, "from": "F", "to": "C"}}]}
+{"id": 43, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 44, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 45, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 46, "pred": [{"name": "convert_temperature", "arguments": {"value": 95, "from": "F", "to": "C"}}]}
+{"id": 47, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 48, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 49, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 50, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 51, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 52, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 53, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 54, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 55, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 56, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 57, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 58, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 59, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 60, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 61, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 62, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 63, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 64, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 65, "pred": [{"name": "convert_temperature", "arguments": {"value": 61, "from": "C", "to": "F"}}]}
+{"id": 66, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 67, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 68, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 69, "pred": [{"name": "convert_temperature", "arguments": {"value": 96, "from": "F", "to": "C"}}]}
+{"id": 70, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 71, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 72, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 73, "pred": [{"name": "convert_temperature", "arguments": {"value": 57, "from": "C", "to": "F"}}]}
+{"id": 74, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 75, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 76, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 77, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 78, "pred": [{"name": "convert_temperature", "arguments": {"value": 103, "from": "F", "to": "C"}}]}
+{"id": 79, "pred": [{"name": "convert_temperature", "arguments": {"value": 85, "from": "F", "to": "C"}}]}
+{"id": 80, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 81, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 82, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 83, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 84, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 85, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 86, "pred": [{"name": "convert_temperature", "arguments": {"value": 95, "from": "F", "to": "C"}}]}
+{"id": 87, "pred": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
+{"id": 88, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 89, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 90, "pred": [{"name": "convert_temperature", "arguments": {"value": 65, "from": "F", "to": "C"}}]}
+{"id": 91, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 92, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 93, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 94, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 95, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 96, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 97, "pred": [{"name": "convert_temperature", "arguments": {"value": 78, "from": "F", "to": "C"}}]}
+{"id": 98, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 99, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 100, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 101, "pred": [{"name": "convert_temperature", "arguments": {"value": 53, "from": "F", "to": "C"}}]}
+{"id": 102, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 103, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 104, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 105, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 106, "pred": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
+{"id": 107, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 108, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 109, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 110, "pred": [{"name": "convert_temperature", "arguments": {"value": 94, "from": "F", "to": "C"}}]}
+{"id": 111, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 112, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 113, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 114, "pred": [{"name": "convert_temperature", "arguments": {"value": 101, "from": "C", "to": "F"}}]}
+{"id": 115, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 116, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 117, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 118, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
+{"id": 119, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 120, "pred": [{"name": "convert_temperature", "arguments": {"value": 73, "from": "F", "to": "C"}}]}
+{"id": 121, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 122, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 123, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 124, "pred": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "C", "to": "F"}}]}
+{"id": 125, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
+{"id": 126, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 127, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 128, "pred": [{"name": "convert_temperature", "arguments": {"value": 100, "from": "F", "to": "C"}}]}
+{"id": 129, "pred": [{"name": "convert_temperature", "arguments": {"value": 71, "from": "C", "to": "F"}}]}
+{"id": 130, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 131, "pred": [{"name": "convert_temperature", "arguments": {"value": 59, "from": "F", "to": "C"}}]}
+{"id": 132, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 6}}]}
+{"id": 133, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 134, "pred": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
+{"id": 135, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 136, "pred": [{"name": "convert_temperature", "arguments": {"value": 104, "from": "F", "to": "C"}}]}
+{"id": 137, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 138, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 139, "pred": [{"name": "convert_temperature", "arguments": {"value": 56, "from": "F", "to": "C"}}]}
+{"id": 140, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 141, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 142, "pred": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
+{"id": 143, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 144, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 145, "pred": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
+{"id": 146, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 147, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 148, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 149, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 150, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 151, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 152, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 153, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 154, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 155, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 156, "pred": [{"name": "convert_temperature", "arguments": {"value": 66, "from": "F", "to": "C"}}]}
+{"id": 157, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 158, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 159, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 160, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 161, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 162, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 163, "pred": [{"name": "convert_temperature", "arguments": {"value": 91, "from": "F", "to": "C"}}]}
+{"id": 164, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 165, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 166, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 167, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 168, "pred": [{"name": "create_event", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 169, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 170, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 171, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 172, "pred": [{"name": "convert_temperature", "arguments": {"value": 81, "from": "F", "to": "C"}}]}
+{"id": 173, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 174, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 175, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
+{"id": 176, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 177, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 178, "pred": [{"name": "create_event", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 179, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 180, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 181, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 182, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 183, "pred": [{"name": "convert_temperature", "arguments": {"value": 98, "from": "F", "to": "C"}}]}
+{"id": 184, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 185, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 186, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 187, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 188, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 189, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 190, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 191, "pred": [{"name": "convert_temperature", "arguments": {"value": 102, "from": "F", "to": "C"}}]}
+{"id": 192, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 193, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
+{"id": 194, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 195, "pred": [{"name": "convert_temperature", "arguments": {"value": 71, "from": "C", "to": "F"}}]}
+{"id": 196, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 197, "pred": [{"name": "convert_temperature", "arguments": {"value": 99, "from": "F", "to": "C"}}]}
+{"id": 198, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 199, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 200, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 201, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 202, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
+{"id": 203, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 204, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 205, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
+{"id": 206, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 207, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 208, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 209, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 210, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 211, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 212, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 213, "pred": [{"name": "convert_temperature", "arguments": {"value": 94, "from": "C", "to": "F"}}]}
+{"id": 214, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 215, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 216, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 217, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 218, "pred": [{"name": "convert_temperature", "arguments": {"value": 93, "from": "F", "to": "C"}}]}
+{"id": 219, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 220, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
+{"id": 221, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 222, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 223, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 224, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 225, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "C", "to": "F"}}]}
+{"id": 226, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 227, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 228, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 229, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 230, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 231, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 232, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
+{"id": 233, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 234, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 235, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 236, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 237, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 238, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 239, "pred": [{"name": "convert_temperature", "arguments": {"value": 55, "from": "F", "to": "C"}}]}
+{"id": 240, "pred": [{"name": "convert_temperature", "arguments": {"value": 57, "from": "F", "to": "C"}}]}
+{"id": 241, "pred": [{"name": "convert_temperature", "arguments": {"value": 72, "from": "F", "to": "C"}}]}
+{"id": 242, "pred": [{"name": "convert_temperature", "arguments": {"value": 50, "from": "C", "to": "F"}}]}
+{"id": 243, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 244, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 245, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 246, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 247, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 248, "pred": [{"name": "convert_temperature", "arguments": {"value": 88, "from": "F", "to": "C"}}]}
+{"id": 249, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 250, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 251, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 252, "pred": [{"name": "convert_temperature", "arguments": {"value": 58, "from": "F", "to": "C"}}]}
+{"id": 253, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 254, "pred": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
+{"id": 255, "pred": [{"name": "convert_temperature", "arguments": {"value": 85, "from": "F", "to": "C"}}]}
+{"id": 256, "pred": [{"name": "convert_temperature", "arguments": {"value": 87, "from": "F", "to": "C"}}]}
+{"id": 257, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 258, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 259, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 260, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 261, "pred": [{"name": "convert_temperature", "arguments": {"value": 65, "from": "F", "to": "C"}}]}
+{"id": 262, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 263, "pred": [{"name": "convert_temperature", "arguments": {"value": 92, "from": "F", "to": "C"}}]}
+{"id": 264, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 265, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 266, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 267, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 268, "pred": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
+{"id": 269, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 270, "pred": [{"name": "convert_temperature", "arguments": {"value": 55, "from": "C", "to": "F"}}]}
+{"id": 271, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 272, "pred": [{"name": "convert_temperature", "arguments": {"value": 74, "from": "F", "to": "C"}}]}
+{"id": 273, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 274, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 275, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 276, "pred": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
+{"id": 277, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 278, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 279, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 280, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 281, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 282, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 283, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 284, "pred": [{"name": "convert_temperature", "arguments": {"value": 72, "from": "F", "to": "C"}}]}
+{"id": 285, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 286, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 287, "pred": [{"name": "convert_temperature", "arguments": {"value": 103, "from": "C", "to": "F"}}]}
+{"id": 288, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 289, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 290, "pred": [{"name": "convert_temperature", "arguments": {"value": 99, "from": "F", "to": "C"}}]}
+{"id": 291, "pred": [{"name": "convert_temperature", "arguments": {"value": 77, "from": "F", "to": "C"}}]}
+{"id": 292, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 293, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 294, "pred": [{"name": "create_event", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 295, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 296, "pred": [{"name": "convert_temperature", "arguments": {"value": 50, "from": "F", "to": "C"}}]}
+{"id": 297, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 298, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 299, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 300, "pred": [{"name": "convert_temperature", "arguments": {"value": 105, "from": "F", "to": "C"}}]}
+{"id": 301, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 302, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 303, "pred": [{"name": "convert_temperature", "arguments": {"value": 84, "from": "F", "to": "C"}}]}
+{"id": 304, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 305, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 306, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 307, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 308, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 309, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 310, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 311, "pred": [{"name": "convert_temperature", "arguments": {"value": 78, "from": "F", "to": "C"}}]}
+{"id": 312, "pred": [{"name": "convert_temperature", "arguments": {"value": 60, "from": "F", "to": "C"}}]}
+{"id": 313, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 314, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 315, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 316, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 6}}]}
+{"id": 317, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 318, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 319, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 320, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
+{"id": 321, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 322, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 323, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 324, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 325, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 326, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 327, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 328, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 329, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 330, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
+{"id": 331, "pred": [{"name": "convert_temperature", "arguments": {"value": 59, "from": "F", "to": "C"}}]}
+{"id": 332, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 333, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 334, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 335, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 336, "pred": [{"name": "convert_temperature", "arguments": {"value": 91, "from": "F", "to": "C"}}]}
+{"id": 337, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 338, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
+{"id": 339, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
+{"id": 340, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 341, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 342, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 343, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
+{"id": 344, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 345, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 346, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
+{"id": 347, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 348, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 349, "pred": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
+{"id": 350, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 351, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 352, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 353, "pred": [{"name": "convert_temperature", "arguments": {"value": 79, "from": "F", "to": "C"}}]}
+{"id": 354, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 355, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 356, "pred": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
+{"id": 357, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
+{"id": 358, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 359, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 360, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 361, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 362, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 363, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 364, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
+{"id": 365, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 366, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 367, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
+{"id": 368, "pred": [{"name": "convert_temperature", "arguments": {"value": 70, "from": "F", "to": "C"}}]}
+{"id": 369, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
+{"id": 370, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 371, "pred": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
+{"id": 372, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
+{"id": 373, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
+{"id": 374, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "C", "to": "F"}}]}
+{"id": 375, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
+{"id": 376, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
+{"id": 377, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 378, "pred": [{"name": "convert_temperature", "arguments": {"value": 50, "from": "F", "to": "C"}}]}
+{"id": 379, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 380, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
+{"id": 381, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
+{"id": 382, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 383, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 384, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
+{"id": 385, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 386, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
+{"id": 387, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 388, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
+{"id": 389, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 390, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
+{"id": 391, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
+{"id": 392, "pred": [{"name": "convert_temperature", "arguments": {"value": 70, "from": "F", "to": "C"}}]}
+{"id": 393, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
+{"id": 394, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
+{"id": 395, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
+{"id": 396, "pred": [{"name": "convert_temperature", "arguments": {"value": 82, "from": "C", "to": "F"}}]}
+{"id": 397, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
+{"id": 398, "pred": [{"name": "convert_temperature", "arguments": {"value": 64, "from": "F", "to": "C"}}]}
+{"id": 399, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
