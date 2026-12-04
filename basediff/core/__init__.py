@@ -4,5 +4,6 @@ No torch, no numpy: only the standard library. The payments study in basediff/ev
 uses its own task-specific grader; this package works on any JSONL predictions.
 """
 from basediff.core.compare import compare_files
+from basediff.core.io import BasediffError
 
-__all__ = ["compare_files"]
+__all__ = ["compare_files", "BasediffError"]
