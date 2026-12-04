@@ -3,6 +3,8 @@
 Not real model outputs: an "old" and a "new" model are simulated with fixed error rates so
 the report has something to show. The new model is better overall but worse on
 multi-call requests and on unit conversion, the kind of regression accuracy hides.
+Predictions are raw model text, as a Qwen model writes it: the old model in Qwen's
+<tool_call> JSON blocks, the new one in the qwen3_coder XML form.
 
     python examples/toolcall/make_demo.py      # writes gold/old/old_seed2/new .jsonl here
 """
@@ -48,9 +50,22 @@ def corrupt(calls, kind, rng):
     return calls
 
 
-def model(items, err, seed):
+def as_json_blocks(calls):
+    return "\n".join(f"<tool_call>\n{json.dumps(c)}\n</tool_call>" for c in calls)
+
+
+def as_xml(calls):
+    out = []
+    for c in calls:
+        params = "".join(f"<parameter={k}>\n{v}\n</parameter>\n" for k, v in c["arguments"].items())
+        out.append(f"<tool_call>\n<function={c['name']}>\n{params}</function>\n</tool_call>")
+    return "\n".join(out)
+
+
+def model(items, err, seed, fmt=as_json_blocks):
     rng = random.Random(seed)
-    return [{"id": it["id"], "pred": corrupt(it["gold"], it["kind"], rng) if rng.random() < err[it["kind"]] else it["gold"]}
+    return [{"id": it["id"],
+             "pred": fmt(corrupt(it["gold"], it["kind"], rng) if rng.random() < err[it["kind"]] else it["gold"])}
             for it in items]
 
 
@@ -67,7 +82,7 @@ def main():
     old_err = {"weather": 0.15, "convert": 0.10, "multi": 0.20, "reminder": 0.20}
     new_err = {"weather": 0.04, "convert": 0.22, "multi": 0.35, "reminder": 0.05}
     old = model(items, old_err, 1)
-    files = {"gold": items, "old": old, "old_seed2": retrain(old, items, old_err, 2), "new": model(items, new_err, 3)}
+    files = {"gold": items, "old": old, "old_seed2": retrain(old, items, old_err, 2), "new": model(items, new_err, 3, as_xml)}
     for name, rows in files.items():
         (OUT / f"{name}.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
     print(f"wrote {', '.join(files)} ({len(items)} items) to {OUT}")

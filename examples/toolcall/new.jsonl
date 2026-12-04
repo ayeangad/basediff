@@ -1,400 +1,400 @@
-{"id": 0, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 1, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 2, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
-{"id": 3, "pred": [{"name": "convert_temperature", "arguments": {"value": 72, "from": "F", "to": "C"}}]}
-{"id": 4, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
-{"id": 5, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 6, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 7, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
-{"id": 8, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
-{"id": 9, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 10, "pred": [{"name": "convert_temperature", "arguments": {"value": 85, "from": "F", "to": "C"}}]}
-{"id": 11, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 12, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 13, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
-{"id": 14, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
-{"id": 15, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
-{"id": 16, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
-{"id": 17, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
-{"id": 18, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 6}}]}
-{"id": 19, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 20, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 21, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
-{"id": 22, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 23, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 24, "pred": [{"name": "convert_temperature", "arguments": {"value": 56, "from": "F", "to": "C"}}]}
-{"id": 25, "pred": [{"name": "convert_temperature", "arguments": {"value": 95, "from": "F", "to": "C"}}]}
-{"id": 26, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 27, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
-{"id": 28, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
-{"id": 29, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 30, "pred": [{"name": "convert_temperature", "arguments": {"value": 68, "from": "F", "to": "C"}}]}
-{"id": 31, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 32, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 33, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
-{"id": 34, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 35, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 36, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 37, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
-{"id": 38, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
-{"id": 39, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 40, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
-{"id": 41, "pred": [{"name": "convert_temperature", "arguments": {"value": 81, "from": "F", "to": "C"}}]}
-{"id": 42, "pred": [{"name": "convert_temperature", "arguments": {"value": 70, "from": "F", "to": "C"}}]}
-{"id": 43, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
-{"id": 44, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
-{"id": 45, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 46, "pred": [{"name": "convert_temperature", "arguments": {"value": 95, "from": "F", "to": "C"}}]}
-{"id": 47, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 48, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 49, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
-{"id": 50, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 51, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 52, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
-{"id": 53, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 54, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
-{"id": 55, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 56, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 57, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
-{"id": 58, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 59, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
-{"id": 60, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 61, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
-{"id": 62, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 63, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 64, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 65, "pred": [{"name": "convert_temperature", "arguments": {"value": 61, "from": "C", "to": "F"}}]}
-{"id": 66, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 67, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 68, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 69, "pred": [{"name": "convert_temperature", "arguments": {"value": 96, "from": "F", "to": "C"}}]}
-{"id": 70, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
-{"id": 71, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 72, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 73, "pred": [{"name": "convert_temperature", "arguments": {"value": 57, "from": "C", "to": "F"}}]}
-{"id": 74, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
-{"id": 75, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 76, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 77, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
-{"id": 78, "pred": [{"name": "convert_temperature", "arguments": {"value": 103, "from": "F", "to": "C"}}]}
-{"id": 79, "pred": [{"name": "convert_temperature", "arguments": {"value": 85, "from": "F", "to": "C"}}]}
-{"id": 80, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 81, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 82, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 83, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 84, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 85, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
-{"id": 86, "pred": [{"name": "convert_temperature", "arguments": {"value": 95, "from": "F", "to": "C"}}]}
-{"id": 87, "pred": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
-{"id": 88, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
-{"id": 89, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 90, "pred": [{"name": "convert_temperature", "arguments": {"value": 65, "from": "F", "to": "C"}}]}
-{"id": 91, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 92, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 93, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 94, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
-{"id": 95, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 96, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
-{"id": 97, "pred": [{"name": "convert_temperature", "arguments": {"value": 78, "from": "F", "to": "C"}}]}
-{"id": 98, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
-{"id": 99, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
-{"id": 100, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 101, "pred": [{"name": "convert_temperature", "arguments": {"value": 53, "from": "F", "to": "C"}}]}
-{"id": 102, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
-{"id": 103, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
-{"id": 104, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 105, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 106, "pred": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
-{"id": 107, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 108, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
-{"id": 109, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 110, "pred": [{"name": "convert_temperature", "arguments": {"value": 94, "from": "F", "to": "C"}}]}
-{"id": 111, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 112, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 113, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 114, "pred": [{"name": "convert_temperature", "arguments": {"value": 101, "from": "C", "to": "F"}}]}
-{"id": 115, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 116, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 117, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 118, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
-{"id": 119, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 120, "pred": [{"name": "convert_temperature", "arguments": {"value": 73, "from": "F", "to": "C"}}]}
-{"id": 121, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
-{"id": 122, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
-{"id": 123, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 124, "pred": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "C", "to": "F"}}]}
-{"id": 125, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
-{"id": 126, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 127, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 128, "pred": [{"name": "convert_temperature", "arguments": {"value": 100, "from": "F", "to": "C"}}]}
-{"id": 129, "pred": [{"name": "convert_temperature", "arguments": {"value": 71, "from": "C", "to": "F"}}]}
-{"id": 130, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
-{"id": 131, "pred": [{"name": "convert_temperature", "arguments": {"value": 59, "from": "F", "to": "C"}}]}
-{"id": 132, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 6}}]}
-{"id": 133, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
-{"id": 134, "pred": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
-{"id": 135, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 136, "pred": [{"name": "convert_temperature", "arguments": {"value": 104, "from": "F", "to": "C"}}]}
-{"id": 137, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
-{"id": 138, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 139, "pred": [{"name": "convert_temperature", "arguments": {"value": 56, "from": "F", "to": "C"}}]}
-{"id": 140, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 141, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 142, "pred": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
-{"id": 143, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 144, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 145, "pred": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
-{"id": 146, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 147, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
-{"id": 148, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 149, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 150, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 151, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
-{"id": 152, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 153, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
-{"id": 154, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 155, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
-{"id": 156, "pred": [{"name": "convert_temperature", "arguments": {"value": 66, "from": "F", "to": "C"}}]}
-{"id": 157, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
-{"id": 158, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 159, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 160, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 161, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 162, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 163, "pred": [{"name": "convert_temperature", "arguments": {"value": 91, "from": "F", "to": "C"}}]}
-{"id": 164, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 165, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
-{"id": 166, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 167, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 168, "pred": [{"name": "create_event", "arguments": {"text": "call mom", "in_hours": 2}}]}
-{"id": 169, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
-{"id": 170, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
-{"id": 171, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
-{"id": 172, "pred": [{"name": "convert_temperature", "arguments": {"value": 81, "from": "F", "to": "C"}}]}
-{"id": 173, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 174, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 175, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
-{"id": 176, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
-{"id": 177, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
-{"id": 178, "pred": [{"name": "create_event", "arguments": {"text": "call mom", "in_hours": 12}}]}
-{"id": 179, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
-{"id": 180, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 181, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 182, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 183, "pred": [{"name": "convert_temperature", "arguments": {"value": 98, "from": "F", "to": "C"}}]}
-{"id": 184, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 185, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 186, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 187, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
-{"id": 188, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
-{"id": 189, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 190, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
-{"id": 191, "pred": [{"name": "convert_temperature", "arguments": {"value": 102, "from": "F", "to": "C"}}]}
-{"id": 192, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 193, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 1}}]}
-{"id": 194, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 195, "pred": [{"name": "convert_temperature", "arguments": {"value": 71, "from": "C", "to": "F"}}]}
-{"id": 196, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 197, "pred": [{"name": "convert_temperature", "arguments": {"value": 99, "from": "F", "to": "C"}}]}
-{"id": 198, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 199, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
-{"id": 200, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 201, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 202, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
-{"id": 203, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 204, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 205, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 11}}]}
-{"id": 206, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 207, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
-{"id": 208, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
-{"id": 209, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
-{"id": 210, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 211, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 212, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 213, "pred": [{"name": "convert_temperature", "arguments": {"value": 94, "from": "C", "to": "F"}}]}
-{"id": 214, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
-{"id": 215, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
-{"id": 216, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 217, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
-{"id": 218, "pred": [{"name": "convert_temperature", "arguments": {"value": 93, "from": "F", "to": "C"}}]}
-{"id": 219, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
-{"id": 220, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
-{"id": 221, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 222, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 223, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 224, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 225, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "C", "to": "F"}}]}
-{"id": 226, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 227, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
-{"id": 228, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
-{"id": 229, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 230, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
-{"id": 231, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 232, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 2}}]}
-{"id": 233, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 234, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 235, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
-{"id": 236, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 237, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 238, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 239, "pred": [{"name": "convert_temperature", "arguments": {"value": 55, "from": "F", "to": "C"}}]}
-{"id": 240, "pred": [{"name": "convert_temperature", "arguments": {"value": 57, "from": "F", "to": "C"}}]}
-{"id": 241, "pred": [{"name": "convert_temperature", "arguments": {"value": 72, "from": "F", "to": "C"}}]}
-{"id": 242, "pred": [{"name": "convert_temperature", "arguments": {"value": 50, "from": "C", "to": "F"}}]}
-{"id": 243, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 244, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 245, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 246, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 247, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 248, "pred": [{"name": "convert_temperature", "arguments": {"value": 88, "from": "F", "to": "C"}}]}
-{"id": 249, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 250, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 251, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 252, "pred": [{"name": "convert_temperature", "arguments": {"value": 58, "from": "F", "to": "C"}}]}
-{"id": 253, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 254, "pred": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
-{"id": 255, "pred": [{"name": "convert_temperature", "arguments": {"value": 85, "from": "F", "to": "C"}}]}
-{"id": 256, "pred": [{"name": "convert_temperature", "arguments": {"value": 87, "from": "F", "to": "C"}}]}
-{"id": 257, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 258, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
-{"id": 259, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
-{"id": 260, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 261, "pred": [{"name": "convert_temperature", "arguments": {"value": 65, "from": "F", "to": "C"}}]}
-{"id": 262, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 263, "pred": [{"name": "convert_temperature", "arguments": {"value": 92, "from": "F", "to": "C"}}]}
-{"id": 264, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 265, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
-{"id": 266, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 267, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 268, "pred": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
-{"id": 269, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 270, "pred": [{"name": "convert_temperature", "arguments": {"value": 55, "from": "C", "to": "F"}}]}
-{"id": 271, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 272, "pred": [{"name": "convert_temperature", "arguments": {"value": 74, "from": "F", "to": "C"}}]}
-{"id": 273, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
-{"id": 274, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 275, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
-{"id": 276, "pred": [{"name": "convert_temperature", "arguments": {"value": 80, "from": "F", "to": "C"}}]}
-{"id": 277, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 278, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 279, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 280, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 281, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 282, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 283, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 284, "pred": [{"name": "convert_temperature", "arguments": {"value": 72, "from": "F", "to": "C"}}]}
-{"id": 285, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 286, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
-{"id": 287, "pred": [{"name": "convert_temperature", "arguments": {"value": 103, "from": "C", "to": "F"}}]}
-{"id": 288, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
-{"id": 289, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 290, "pred": [{"name": "convert_temperature", "arguments": {"value": 99, "from": "F", "to": "C"}}]}
-{"id": 291, "pred": [{"name": "convert_temperature", "arguments": {"value": 77, "from": "F", "to": "C"}}]}
-{"id": 292, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
-{"id": 293, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
-{"id": 294, "pred": [{"name": "create_event", "arguments": {"text": "call mom", "in_hours": 5}}]}
-{"id": 295, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 296, "pred": [{"name": "convert_temperature", "arguments": {"value": 50, "from": "F", "to": "C"}}]}
-{"id": 297, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
-{"id": 298, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
-{"id": 299, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 300, "pred": [{"name": "convert_temperature", "arguments": {"value": 105, "from": "F", "to": "C"}}]}
-{"id": 301, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 302, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 303, "pred": [{"name": "convert_temperature", "arguments": {"value": 84, "from": "F", "to": "C"}}]}
-{"id": 304, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
-{"id": 305, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 306, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 307, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
-{"id": 308, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 309, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
-{"id": 310, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
-{"id": 311, "pred": [{"name": "convert_temperature", "arguments": {"value": 78, "from": "F", "to": "C"}}]}
-{"id": 312, "pred": [{"name": "convert_temperature", "arguments": {"value": 60, "from": "F", "to": "C"}}]}
-{"id": 313, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 314, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 315, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
-{"id": 316, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 6}}]}
-{"id": 317, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 318, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 319, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 320, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Pune"}}]}
-{"id": 321, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 322, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 323, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 324, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 325, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 326, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 327, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 328, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 329, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 330, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 5}}]}
-{"id": 331, "pred": [{"name": "convert_temperature", "arguments": {"value": 59, "from": "F", "to": "C"}}]}
-{"id": 332, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
-{"id": 333, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 334, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 335, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
-{"id": 336, "pred": [{"name": "convert_temperature", "arguments": {"value": 91, "from": "F", "to": "C"}}]}
-{"id": 337, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
-{"id": 338, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}, {"name": "get_time", "arguments": {"city": "Bengaluru"}}]}
-{"id": 339, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 3}}]}
-{"id": 340, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 341, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 342, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 343, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}, {"name": "get_time", "arguments": {"city": "Kolkata"}}]}
-{"id": 344, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 345, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
-{"id": 346, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 7}}]}
-{"id": 347, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 348, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 349, "pred": [{"name": "convert_temperature", "arguments": {"value": 97, "from": "F", "to": "C"}}]}
-{"id": 350, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 351, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
-{"id": 352, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 353, "pred": [{"name": "convert_temperature", "arguments": {"value": 79, "from": "F", "to": "C"}}]}
-{"id": 354, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 355, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
-{"id": 356, "pred": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
-{"id": 357, "pred": [{"name": "convert_temperature", "arguments": {"value": 52, "from": "F", "to": "C"}}]}
-{"id": 358, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 359, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 360, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 361, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 362, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 363, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 364, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 8}}]}
-{"id": 365, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 366, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
-{"id": 367, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}]}
-{"id": 368, "pred": [{"name": "convert_temperature", "arguments": {"value": 70, "from": "F", "to": "C"}}]}
-{"id": 369, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "F", "to": "C"}}]}
-{"id": 370, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 371, "pred": [{"name": "convert_temperature", "arguments": {"value": 63, "from": "F", "to": "C"}}]}
-{"id": 372, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 4}}]}
-{"id": 373, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}]}
-{"id": 374, "pred": [{"name": "convert_temperature", "arguments": {"value": 83, "from": "C", "to": "F"}}]}
-{"id": 375, "pred": [{"name": "get_weather", "arguments": {"city": "Chennai"}}, {"name": "get_time", "arguments": {"city": "Chennai"}}]}
-{"id": 376, "pred": [{"name": "get_weather", "arguments": {"city": "Lucknow"}}, {"name": "get_time", "arguments": {"city": "Lucknow"}}]}
-{"id": 377, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 378, "pred": [{"name": "convert_temperature", "arguments": {"value": 50, "from": "F", "to": "C"}}]}
-{"id": 379, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
-{"id": 380, "pred": [{"name": "get_weather", "arguments": {"city": "Pune"}}]}
-{"id": 381, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}, {"name": "get_time", "arguments": {"city": "Jaipur"}}]}
-{"id": 382, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 383, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
-{"id": 384, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}]}
-{"id": 385, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 386, "pred": [{"name": "get_weather", "arguments": {"city": "Delhi"}}, {"name": "get_time", "arguments": {"city": "Delhi"}}]}
-{"id": 387, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
-{"id": 388, "pred": [{"name": "get_weather", "arguments": {"city": "Kolkata"}}]}
-{"id": 389, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 390, "pred": [{"name": "get_weather", "arguments": {"city": "Jaipur"}}]}
-{"id": 391, "pred": [{"name": "get_weather", "arguments": {"city": "Bengaluru"}}]}
-{"id": 392, "pred": [{"name": "convert_temperature", "arguments": {"value": 70, "from": "F", "to": "C"}}]}
-{"id": 393, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}, {"name": "get_time", "arguments": {"city": "Mumbai"}}]}
-{"id": 394, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 10}}]}
-{"id": 395, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 12}}]}
-{"id": 396, "pred": [{"name": "convert_temperature", "arguments": {"value": 82, "from": "C", "to": "F"}}]}
-{"id": 397, "pred": [{"name": "set_reminder", "arguments": {"text": "call mom", "in_hours": 9}}]}
-{"id": 398, "pred": [{"name": "convert_temperature", "arguments": {"value": 64, "from": "F", "to": "C"}}]}
-{"id": 399, "pred": [{"name": "get_weather", "arguments": {"city": "Mumbai"}}]}
+{"id": 0, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 1, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 2, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n7\n</parameter>\n</function>\n</tool_call>"}
+{"id": 3, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n72\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 4, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n9\n</parameter>\n</function>\n</tool_call>"}
+{"id": 5, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 6, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 7, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n9\n</parameter>\n</function>\n</tool_call>"}
+{"id": 8, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n5\n</parameter>\n</function>\n</tool_call>"}
+{"id": 9, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 10, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n85\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 11, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 12, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 13, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n9\n</parameter>\n</function>\n</tool_call>"}
+{"id": 14, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 15, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n1\n</parameter>\n</function>\n</tool_call>"}
+{"id": 16, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n2\n</parameter>\n</function>\n</tool_call>"}
+{"id": 17, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 18, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n6\n</parameter>\n</function>\n</tool_call>"}
+{"id": 19, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 20, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 21, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n4\n</parameter>\n</function>\n</tool_call>"}
+{"id": 22, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 23, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 24, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n56\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 25, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n95\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 26, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 27, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n10\n</parameter>\n</function>\n</tool_call>"}
+{"id": 28, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n8\n</parameter>\n</function>\n</tool_call>"}
+{"id": 29, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 30, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n68\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 31, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 32, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 33, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n8\n</parameter>\n</function>\n</tool_call>"}
+{"id": 34, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 35, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 36, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 37, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n12\n</parameter>\n</function>\n</tool_call>"}
+{"id": 38, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n9\n</parameter>\n</function>\n</tool_call>"}
+{"id": 39, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 40, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n10\n</parameter>\n</function>\n</tool_call>"}
+{"id": 41, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n81\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 42, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n70\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 43, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n8\n</parameter>\n</function>\n</tool_call>"}
+{"id": 44, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n4\n</parameter>\n</function>\n</tool_call>"}
+{"id": 45, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 46, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n95\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 47, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 48, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 49, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 50, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 51, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 52, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n1\n</parameter>\n</function>\n</tool_call>"}
+{"id": 53, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 54, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n7\n</parameter>\n</function>\n</tool_call>"}
+{"id": 55, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 56, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 57, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n4\n</parameter>\n</function>\n</tool_call>"}
+{"id": 58, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 59, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 60, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 61, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n10\n</parameter>\n</function>\n</tool_call>"}
+{"id": 62, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 63, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 64, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 65, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n61\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 66, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 67, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 68, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 69, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n96\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 70, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 71, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 72, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 73, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n57\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 74, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n11\n</parameter>\n</function>\n</tool_call>"}
+{"id": 75, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 76, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 77, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n11\n</parameter>\n</function>\n</tool_call>"}
+{"id": 78, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n103\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 79, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n85\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 80, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 81, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 82, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 83, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 84, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 85, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n11\n</parameter>\n</function>\n</tool_call>"}
+{"id": 86, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n95\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 87, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n97\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 88, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 89, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 90, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n65\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 91, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 92, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 93, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 94, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n11\n</parameter>\n</function>\n</tool_call>"}
+{"id": 95, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 96, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 97, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n78\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 98, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n9\n</parameter>\n</function>\n</tool_call>"}
+{"id": 99, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n1\n</parameter>\n</function>\n</tool_call>"}
+{"id": 100, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 101, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n53\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 102, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 103, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n12\n</parameter>\n</function>\n</tool_call>"}
+{"id": 104, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 105, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 106, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n63\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 107, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 108, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n4\n</parameter>\n</function>\n</tool_call>"}
+{"id": 109, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 110, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n94\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 111, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 112, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 113, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 114, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n101\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 115, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 116, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 117, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 118, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n52\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 119, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 120, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n73\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 121, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n12\n</parameter>\n</function>\n</tool_call>"}
+{"id": 122, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n12\n</parameter>\n</function>\n</tool_call>"}
+{"id": 123, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 124, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n63\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 125, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 126, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 127, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 128, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n100\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 129, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n71\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 130, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n1\n</parameter>\n</function>\n</tool_call>"}
+{"id": 131, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n59\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 132, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n6\n</parameter>\n</function>\n</tool_call>"}
+{"id": 133, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 134, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n80\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 135, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 136, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n104\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 137, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n5\n</parameter>\n</function>\n</tool_call>"}
+{"id": 138, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 139, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n56\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 140, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 141, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 142, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n80\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 143, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 144, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 145, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n97\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 146, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 147, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n11\n</parameter>\n</function>\n</tool_call>"}
+{"id": 148, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 149, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 150, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 151, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 152, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 153, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n8\n</parameter>\n</function>\n</tool_call>"}
+{"id": 154, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 155, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 156, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n66\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 157, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n7\n</parameter>\n</function>\n</tool_call>"}
+{"id": 158, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 159, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 160, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 161, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 162, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 163, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n91\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 164, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 165, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n2\n</parameter>\n</function>\n</tool_call>"}
+{"id": 166, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 167, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 168, "pred": "<tool_call>\n<function=create_event>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n2\n</parameter>\n</function>\n</tool_call>"}
+{"id": 169, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n3\n</parameter>\n</function>\n</tool_call>"}
+{"id": 170, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n11\n</parameter>\n</function>\n</tool_call>"}
+{"id": 171, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 172, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n81\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 173, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 174, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 175, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n52\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 176, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n5\n</parameter>\n</function>\n</tool_call>"}
+{"id": 177, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n7\n</parameter>\n</function>\n</tool_call>"}
+{"id": 178, "pred": "<tool_call>\n<function=create_event>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n12\n</parameter>\n</function>\n</tool_call>"}
+{"id": 179, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 180, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 181, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 182, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 183, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n98\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 184, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 185, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 186, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 187, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n9\n</parameter>\n</function>\n</tool_call>"}
+{"id": 188, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n10\n</parameter>\n</function>\n</tool_call>"}
+{"id": 189, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 190, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 191, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n102\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 192, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 193, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n1\n</parameter>\n</function>\n</tool_call>"}
+{"id": 194, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 195, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n71\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 196, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 197, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n99\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 198, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 199, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 200, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 201, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 202, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n52\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 203, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 204, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 205, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n11\n</parameter>\n</function>\n</tool_call>"}
+{"id": 206, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 207, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 208, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n7\n</parameter>\n</function>\n</tool_call>"}
+{"id": 209, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 210, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 211, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 212, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 213, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n94\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 214, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n4\n</parameter>\n</function>\n</tool_call>"}
+{"id": 215, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 216, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 217, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n10\n</parameter>\n</function>\n</tool_call>"}
+{"id": 218, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n93\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 219, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n3\n</parameter>\n</function>\n</tool_call>"}
+{"id": 220, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 221, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 222, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 223, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 224, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 225, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n52\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 226, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 227, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n83\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 228, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n4\n</parameter>\n</function>\n</tool_call>"}
+{"id": 229, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 230, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n2\n</parameter>\n</function>\n</tool_call>"}
+{"id": 231, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 232, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n2\n</parameter>\n</function>\n</tool_call>"}
+{"id": 233, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 234, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 235, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 236, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 237, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 238, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 239, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n55\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 240, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n57\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 241, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n72\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 242, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n50\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 243, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 244, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 245, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 246, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 247, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 248, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n88\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 249, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 250, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 251, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 252, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n58\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 253, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 254, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n80\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 255, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n85\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 256, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n87\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 257, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 258, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n3\n</parameter>\n</function>\n</tool_call>"}
+{"id": 259, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 260, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 261, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n65\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 262, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 263, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n92\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 264, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 265, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n7\n</parameter>\n</function>\n</tool_call>"}
+{"id": 266, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 267, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 268, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n97\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 269, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 270, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n55\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 271, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 272, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n74\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 273, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 274, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 275, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 276, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n80\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 277, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 278, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 279, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 280, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 281, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 282, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 283, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 284, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n72\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 285, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 286, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 287, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n103\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 288, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 289, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 290, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n99\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 291, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n77\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 292, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 293, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 294, "pred": "<tool_call>\n<function=create_event>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n5\n</parameter>\n</function>\n</tool_call>"}
+{"id": 295, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 296, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n50\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 297, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n83\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 298, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n8\n</parameter>\n</function>\n</tool_call>"}
+{"id": 299, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 300, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n105\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 301, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 302, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 303, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n84\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 304, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n83\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 305, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 306, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 307, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n83\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 308, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 309, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n7\n</parameter>\n</function>\n</tool_call>"}
+{"id": 310, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n12\n</parameter>\n</function>\n</tool_call>"}
+{"id": 311, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n78\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 312, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n60\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 313, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 314, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 315, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n3\n</parameter>\n</function>\n</tool_call>"}
+{"id": 316, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n6\n</parameter>\n</function>\n</tool_call>"}
+{"id": 317, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 318, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 319, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 320, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 321, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 322, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 323, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 324, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 325, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 326, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 327, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 328, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 329, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 330, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n5\n</parameter>\n</function>\n</tool_call>"}
+{"id": 331, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n59\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 332, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n4\n</parameter>\n</function>\n</tool_call>"}
+{"id": 333, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 334, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 335, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 336, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n91\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 337, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 338, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 339, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n3\n</parameter>\n</function>\n</tool_call>"}
+{"id": 340, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 341, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 342, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 343, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 344, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 345, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 346, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n7\n</parameter>\n</function>\n</tool_call>"}
+{"id": 347, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 348, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 349, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n97\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 350, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 351, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n10\n</parameter>\n</function>\n</tool_call>"}
+{"id": 352, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 353, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n79\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 354, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 355, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n8\n</parameter>\n</function>\n</tool_call>"}
+{"id": 356, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n63\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 357, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n52\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 358, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 359, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 360, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 361, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 362, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 363, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 364, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n8\n</parameter>\n</function>\n</tool_call>"}
+{"id": 365, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 366, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n10\n</parameter>\n</function>\n</tool_call>"}
+{"id": 367, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 368, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n70\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 369, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n83\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 370, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 371, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n63\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 372, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n4\n</parameter>\n</function>\n</tool_call>"}
+{"id": 373, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 374, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n83\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 375, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nChennai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 376, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nLucknow\n</parameter>\n</function>\n</tool_call>"}
+{"id": 377, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 378, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n50\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 379, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 380, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nPune\n</parameter>\n</function>\n</tool_call>"}
+{"id": 381, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 382, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 383, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 384, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 385, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 386, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nDelhi\n</parameter>\n</function>\n</tool_call>"}
+{"id": 387, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 388, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nKolkata\n</parameter>\n</function>\n</tool_call>"}
+{"id": 389, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 390, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nJaipur\n</parameter>\n</function>\n</tool_call>"}
+{"id": 391, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBengaluru\n</parameter>\n</function>\n</tool_call>"}
+{"id": 392, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n70\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 393, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=get_time>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
+{"id": 394, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n10\n</parameter>\n</function>\n</tool_call>"}
+{"id": 395, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n12\n</parameter>\n</function>\n</tool_call>"}
+{"id": 396, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n82\n</parameter>\n<parameter=from>\nC\n</parameter>\n<parameter=to>\nF\n</parameter>\n</function>\n</tool_call>"}
+{"id": 397, "pred": "<tool_call>\n<function=set_reminder>\n<parameter=text>\ncall mom\n</parameter>\n<parameter=in_hours>\n9\n</parameter>\n</function>\n</tool_call>"}
+{"id": 398, "pred": "<tool_call>\n<function=convert_temperature>\n<parameter=value>\n64\n</parameter>\n<parameter=from>\nF\n</parameter>\n<parameter=to>\nC\n</parameter>\n</function>\n</tool_call>"}
+{"id": 399, "pred": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMumbai\n</parameter>\n</function>\n</tool_call>"}
