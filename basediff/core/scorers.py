@@ -9,6 +9,8 @@ and `row` is the whole prediction row. Built in:
   tool-call    function calls: OpenAI shape, plain {"name", "arguments"}, Qwen <tool_call> JSON
                blocks or the qwen3_coder XML form; one or many, order-insensitive; says why
                (no call, wrong tool, missing / extra argument, wrong value in an argument)
+  contains     the gold answer appears inside the prediction, after the same normalising
+               ("The capital is Paris." contains "paris")
   given        the prediction row already carries `correct: true/false` (an LLM judge,
                unit tests, human review); no gold needed
 Custom: "path/to/file.py:fn" or "package.module:fn", fn(pred, gold) returning a bool,
@@ -259,6 +261,20 @@ def tool_call_scorer(strict=False):
 tool_call = tool_call_scorer()
 
 
+def contains_scorer(strict=False):
+    def contains(pred, gold, row=None) -> Score:
+        if pred is None:
+            return Score(False, canonical=None, reason="no answer")
+        p, g = norm(pred, strict), norm_text(gold, strict)
+        if isinstance(p, str) and not isinstance(g, (dict, list)):
+            g = g if isinstance(g, str) else norm_text(str(gold), True)  # 5 -> "5", True -> "true"
+            ok = bool(g) and g in p
+        else:
+            ok = p == g
+        return Score(ok, canonical=_key(p), reason=None if ok else "gold not in answer")
+    return contains
+
+
 def given(pred, gold, row=None) -> Score:
     v = (row or {}).get("correct")
     if isinstance(v, str) and v.strip().lower() in ("true", "false", "1", "0", "yes", "no"):
@@ -284,7 +300,7 @@ def _wrap(fn):
     return score
 
 
-SCORERS = ["normalized", "exact", "json-fields", "tool-call", "given"]
+SCORERS = ["normalized", "exact", "contains", "json-fields", "tool-call", "given"]
 
 
 def load_scorer(spec: str, fields: list[str] | None = None, strict_types: bool = False):
@@ -296,6 +312,8 @@ def load_scorer(spec: str, fields: list[str] | None = None, strict_types: bool =
         return json_fields(fields, strict_types)
     if spec == "tool-call":
         return tool_call_scorer(strict_types)
+    if spec == "contains":
+        return contains_scorer(strict_types)
     if spec == "given":
         return given
     if ":" not in spec:
