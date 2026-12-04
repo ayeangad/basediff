@@ -151,6 +151,12 @@ def compare_files(old_path, new_path=None, gold_path=None, scorer: str = "normal
                                 f"and --new-key (keys: {', '.join(k for k in first if not k.startswith('__'))}), "
                                 f"or give a second file")
         new_path = old_path
+    if str(old_path) == str(new_path):
+        ok, nk = old_key or pred_key, new_key or pred_key
+        if ok is None or nk is None or ok == nk:
+            raise BasediffError(f"old and new are the same file ({old_path}) read with the same key, so nothing "
+                                f"could differ. For one file holding both answers use --old-key and --new-key "
+                                f"(e.g. `basediff compare {old_path} --old-key old --new-key new`).")
     gold_src = gold_path or old_path
     gold_rows = read_rows(gold_src)
     if scorer == "given" and not gold_key and not any(k in gold_rows[0] for k in GOLD_KEYS):
