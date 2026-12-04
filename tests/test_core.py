@@ -240,3 +240,110 @@ def test_fewer_items_never_make_ship_easier(tmp_path, b, f, fx):
         if verdicts[small] == "SHIP":
             assert verdicts[large] == "SHIP", verdicts
     assert verdicts[20] != "SHIP", verdicts
+
+
+# --- first-user paths: each must work without reading the docs ------------------------
+QA = [("Capital of France?", "Paris", "geo"), ("Capital of Japan?", "Tokyo", "geo"), ("2+2?", "4", "math"),
+      ("Largest planet?", "Jupiter", "sci"), ("Capital of Peru?", "Lima", "geo")] * 4
+OLD = ["Paris", "Rome", "4", "Jupiter", "Lima"] * 4
+NEW = ["Paris.", "Tokyo.", "4", "Saturn", "\"Lima\""] * 4  # punctuation must not count as wrong
+
+
+def _qa(tmp_path, fmt="jsonl", ids=True):
+    rows = {"gold": [{"question": q, "answer": a, "topic": t} for q, a, t in QA],
+            "old": [{"prediction": p} for p in OLD], "new": [{"prediction": p} for p in NEW]}
+    out = {}
+    for name, rs in rows.items():
+        if ids:
+            rs = [{"id": f"q{i}", **r} for i, r in enumerate(rs)]
+        path = tmp_path / f"{name}.{fmt}"
+        if fmt == "jsonl":
+            write(path, rs)
+        elif fmt == "json":
+            path.write_text(json.dumps(rs))
+        else:
+            import csv
+            with path.open("w", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=list(rs[0]))
+                w.writeheader()
+                w.writerows(rs)
+        out[name] = str(path)
+    return out
+
+
+def _acc(argv, capsys):
+    rc = main(argv)
+    out = capsys.readouterr().out
+    line = next(l for l in out.splitlines() if l.startswith("accuracy"))
+    return rc, line, out
+
+
+EXPECTED = "accuracy       old 80.0%  new 80.0%"
+
+
+@pytest.mark.parametrize("fmt", ["jsonl", "json", "csv"])
+def test_plain_text_answers_in_any_format(tmp_path, capsys, fmt):
+    f = _qa(tmp_path, fmt)
+    rc, line, out = _acc(["compare", f["old"], f["new"], "--gold", f["gold"]], capsys)
+    assert line.startswith(EXPECTED) and rc == 1
+    assert "broken examples (3 of 4" in out and "expected  Jupiter" in out  # --show 3 by default
+
+
+def test_files_without_ids_match_by_order(tmp_path, capsys):
+    f = _qa(tmp_path, ids=False)
+    rc, line, out = _acc(["compare", f["old"], f["new"], "--gold", f["gold"]], capsys)
+    assert line.startswith(EXPECTED) and "matched by line order" in out
+    short = write(tmp_path / "short.jsonl", [{"prediction": "x"}])
+    assert main(["compare", f["old"], str(short), "--gold", f["gold"]]) == 64
+
+
+def test_one_file_with_both_answers(tmp_path, capsys):
+    rows = [{"id": i, "input": q, "expected": a, "old": o, "new": n} for i, ((q, a, _), o, n) in enumerate(zip(QA, OLD, NEW))]
+    both = write(tmp_path / "both.jsonl", rows)
+    assert _acc(["compare", str(both)], capsys)[1].startswith(EXPECTED)
+    renamed = write(tmp_path / "r.jsonl", [{"id": r["id"], "expected": r["expected"], "base": r["old"], "tuned": r["new"]} for r in rows])
+    assert _acc(["compare", str(renamed), "--old-key", "base", "--new-key", "tuned"], capsys)[1].startswith(EXPECTED)
+    assert main(["compare", str(renamed)]) == 64  # one file, no old/new columns: a clear error
+
+
+def test_given_scores_with_only_id_and_correct(tmp_path, capsys):
+    old = write(tmp_path / "o.jsonl", [{"id": i, "correct": i % 5 != 0} for i in range(20)])
+    new = tmp_path / "n.csv"
+    new.write_text("id,correct\n" + "".join(f"{i},{'true' if i % 10 else 'false'}\n" for i in range(20)))
+    rc, line, _ = _acc(["compare", str(old), str(new), "--scorer", "given"], capsys)
+    assert line.startswith("accuracy       old 80.0%  new 90.0%")
+
+
+def test_openai_and_anthropic_response_objects_are_unwrapped(tmp_path, capsys):
+    f = _qa(tmp_path)
+    oai = write(tmp_path / "oai.jsonl", [{"id": f"q{i}", "response": {"choices": [{"message": {"role": "assistant", "content": p}}]}}
+                                         for i, p in enumerate(OLD)])
+    ant = write(tmp_path / "ant.jsonl", [{"id": f"q{i}", "response": {"type": "message", "content": [{"type": "text", "text": p}]}}
+                                         for i, p in enumerate(NEW)])
+    assert _acc(["compare", str(oai), str(ant), "--gold", f["gold"]], capsys)[1].startswith(EXPECTED)
+
+
+def test_openai_tool_calls_are_unwrapped(tmp_path):
+    from basediff.core.compare import unwrap
+    msg = {"choices": [{"message": {"tool_calls": [{"type": "function", "function": {"name": "f", "arguments": "{\"x\": 1}"}}]}}]}
+    assert tool_call(unwrap(msg), {"name": "f", "arguments": {"x": 1}}).correct
+
+
+def test_demo_runs_anywhere(tmp_path, capsys):
+    assert main(["demo", "--dir", str(tmp_path / "d")]) == 0
+    out = capsys.readouterr().out
+    assert "verdict        BLOCK" in out and (tmp_path / "d" / "report.html").exists()
+
+
+def test_no_arguments_prints_a_getting_started_page(capsys):
+    assert main([]) == 0
+    assert "basediff demo" in capsys.readouterr().out
+
+
+def test_custom_scorer_and_slice_by_topic(tmp_path, capsys):
+    f = _qa(tmp_path)
+    sc = tmp_path / "contains.py"
+    sc.write_text("def contains(pred, gold):\n    return gold.lower() in str(pred).lower()\n")
+    rc, line, out = _acc(["compare", f["old"], f["new"], "--gold", f["gold"], "--scorer", f"{sc}:contains",
+                          "--slice-by", "topic"], capsys)
+    assert line.startswith(EXPECTED) and "slices" in out
