@@ -27,7 +27,7 @@ Date: 2026-10-19. Everything below comes from files in this repo (`results/summa
 - **G1 MISSED.**
   - A scores 79.5% on val, but **62.3% on test_id** (target 80–90%).
   - On test rows without drift factors: 70.3% [65.1, 75.0].
-  - Policy-affected rows: 2%, which is the designed stale-policy effect.
+  - Policy-affected rows: 2%. The design expected this from the old threshold; on inspection A mostly never learned the new-beneficiary rule at all, so read it as "wrong on these rows", not "applies the old rule".
   - The task was frozen once test results had been seen. Every comparison is paired against the same A, so the rankings stand. Absolute accuracies are low; say so.
 - **G2: results reported as they came out.** See below.
 - **G3 (partial):** `python -m portcheck.report` rebuilds every table from the saved predictions in ~15 s; the final `results/table.md` matches the draft numbers exactly, and 8 tests pass. A fresh-clone rebuild was not done: the predictions and adapters are gitignored and would need to be shipped as a release artifact.
@@ -86,9 +86,9 @@ No rebuild shows a detectable loss of general ability; every CI includes 0. This
 3. **Rebuilding from the old model's logs does not work here.**
    - R2, R2-KD and R3 all score *below* the model they replace.
    - They copy ~80% of its mistakes, as much as a retrained copy of A does (A′: 77%).
-   - They keep its stale policy (0% on policy rows).
+   - They stay wrong on the policy-affected rows (0%).
    - Soft labels (KD) changed nothing. Filtering cut copied errors (80% → 66%) but did not raise accuracy.
-4. **A small label budget pays off where the business changed.** On new ticket formats, 200 labels recover 73% of the full relabel's gain (+26.0 vs +35.5 points) with 13% of the labels. On old formats it barely helps (−3.2 points vs A), and it never fixes the stale policy there: about 12 corrected policy rows cannot outvote ~100 stale ones in the logs.
+4. **A small label budget pays off where the business changed.** On new ticket formats, 200 labels recover 73% of the full relabel's gain (+26.0 vs +35.5 points) with 13% of the labels. On old formats it barely helps (−3.2 points vs A), and it never fixes the policy-affected rows there: about 12 corrected policy rows cannot outvote ~100 wrong ones in the logs.
 5. **Confidence-targeted labels find twice as many real errors, but did not beat random labels on accuracy.** test_id: 59.2% vs 59.8%. test_drift: 59.5% vs 56.5%, McNemar p = 0.41.
 
 ## 5. Pre-registered hypotheses

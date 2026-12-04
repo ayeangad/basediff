@@ -8,7 +8,7 @@ Eval dashboards score each model on its own. basediff is paired: it lines up the
 
 ```bash
 git clone https://github.com/ayeangad/basediff && cd basediff
-pip install -e .        # no dependencies
+pip install -e .        # no dependencies (or, without cloning: pip install git+https://github.com/ayeangad/basediff)
 basediff compare examples/toolcall/old.jsonl examples/toolcall/new.jsonl \
     --gold examples/toolcall/gold.jsonl --scorer tool-call --slice-by kind \
     --floor examples/toolcall/old_seed2.jsonl --html report.html
@@ -27,9 +27,9 @@ why it broke   wrong value in `from` (13); missing call (12); wrong value in `ci
 parts wrong    tool 15, arg from 13, arg to 13, arg city 9   [an item can have several]
 where          kind=multi: 17/79 broken (21.5% vs 6.2% elsewhere, Holm p 0.00051)
 verdict        BLOCK
-  accuracy  pass       accuracy change +6.2% [+1.5%, +10.8%], margin -2.0%
-  noise     fail       broken 9.2% vs floor 0.2%: excess +9.0% [+6.2%, +12.0%], tolerance 2.0%
-  slices    fail       breaking clearly above 5% over the floor in: kind=convert, kind=multi
+  accuracy  pass       accuracy change +6.2% [+1.4%, +11.1%], margin -2.0%
+  noise     fail       broken 9.2% vs floor 0.2%: excess +9.0% [+6.0%, +11.9%], tolerance 2.0%
+  slices    fail       breaking clearly above 5% over the floor in: kind=multi
 ```
 
 The demo data is synthetic (`examples/toolcall/make_demo.py`): the new model is 6 points better overall but drops the second call on multi-call requests and swaps units on conversions. The predictions are raw Qwen output, `<tool_call>` JSON blocks for the old model and the qwen3_coder XML form for the new one.
@@ -64,7 +64,7 @@ Three checks, each pass, borderline or fail. Any fail is BLOCK, any borderline i
   - neither: the best possible verdict is REVIEW, and it says so.
 - **slices**: a slice blocks if its breaking is clearly above `--slice-tolerance` (default 5 points) over the noise level, using a multiple-comparison-adjusted CI.
 
-A pass always needs the whole confidence interval on the right side, so a small test set lands on REVIEW, never SHIP. When it is too close to call, the output estimates how many items would settle it.
+A pass always needs the whole confidence interval on the right side, and the gate's intervals (Bonett-Price adjusted for paired differences, Wilson for rates) keep a real width even when nothing broke, so a small test set lands on REVIEW, never SHIP: 15 items with zero broken is REVIEW; 600 is SHIP. When it is too close to call, the output estimates how many items would settle it.
 
 Exit codes: `0` SHIP, `1` REVIEW, `2` BLOCK, `64` usage or input error. Also `--json` (with `schema_version`), `--md` for a pull-request comment.
 
@@ -81,11 +81,11 @@ A specialist is a small model fine-tuned for one job. When a better base model s
 
 ### Results
 
-Task: extract 7 fields from messy synthetic payments-ops tickets. The old specialist runs on Qwen2.5-0.5B; every rebuild runs on Qwen3-0.6B. After launch, one risk rule changed (threshold 50k → 25k) and new ticket formats appeared. Comparisons are paired, with 95% CIs. Full tables: [`results/table.md`](results/table.md). Write-up: [`docs/REPORT.md`](docs/REPORT.md).
+Task: extract 7 fields from messy synthetic payments-ops tickets. The old specialist runs on Qwen2.5-0.5B; every rebuild runs on Qwen3-0.6B. After launch, one risk rule changed (threshold 50k → 25k) and new ticket formats appeared. Comparisons are paired, with 95% CIs. A "rule-change ticket" is one whose risk label differs between the old and new threshold. Full tables: [`results/table.md`](results/table.md). Write-up: [`docs/REPORT.md`](docs/REPORT.md).
 
 **test_id (600 tickets).** The old specialist scores 62.3%. Retraining it with another seed flips 2.0% of tickets, which is the noise floor.
 
-| Rebuild on Qwen3 | Human labels | Accuracy | Negative flips | Copies old errors | Stale-policy tickets fixed |
+| Rebuild on Qwen3 | Human labels | Accuracy | Negative flips | Copies old errors | Right on rule-change tickets (old model: 2%) |
 |---|---|---|---|---|---|
 | Prompt only (zero-shot / 3-shot) | 0 | 0% / 3.3% | — | — | 0% |
 | Train on old model's logs (R2) | 0 | 56.5% | 9.0% | 80% | 0% |
@@ -99,9 +99,9 @@ Task: extract 7 fields from messy synthetic payments-ops tickets. The old specia
 
 **Takeaways**
 1. Fine-tuning still matters at this size: prompting the new base alone scores 0–3%.
-2. Rebuilding from the old model's logs scores *below* the old model. It copies its mistakes and its outdated rule.
+2. Rebuilding from the old model's logs scores *below* the old model. It copies its mistakes, including its misses on the 56 tickets the rule change affects.
 3. The best rebuild gains 11 points but breaks 79 tickets: 13.2% of all tickets (6× the seed noise), or 21.1% of the 374 the old model got right. Net accuracy hides this; the per-example diff does not. Under the study's pre-registered gate, every rebuild is BLOCK on test_id.
-4. A small label budget goes a long way where the business changed (new formats). It does not fix a stale rule that the logs repeat many times.
+4. A small label budget goes a long way where the business changed (new formats). On old formats it does not fix the rule-change tickets, where the logs repeat the old model's wrong answer many times.
 5. No rebuild loses general ability (ARC-Easy, all changes within CI of 0).
 
 **Limits:**
@@ -109,7 +109,8 @@ Task: extract 7 fields from messy synthetic payments-ops tickets. The old specia
 - 0.5–0.6B models;
 - one seed per rebuild;
 - human labels simulated with generator gold;
-- the old specialist sits below its planned accuracy (62% vs a target of 80–90%; see `docs/log.md` D14).
+- the old specialist sits below its planned accuracy (62% vs a target of 80–90%; see `docs/log.md` D14);
+- the rule-change column measures accuracy on those 56 tickets only. It does not show *why*: the old model's 2% does not mean it applied the old threshold (it mostly missed the new-beneficiary rule altogether), and a rebuild can score well there by flagging new beneficiaries too often, which costs it elsewhere.
 
 The hypotheses were pre-registered (git tag `prereg`): 2 supported, 4 not supported, 2 partly supported. All are reported in the write-up.
 
