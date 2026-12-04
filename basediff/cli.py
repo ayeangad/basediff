@@ -20,7 +20,8 @@ def _diff(a) -> int:
     print(f"accuracy       old {d['old_acc']:.1%}  new {d['new_acc']:.1%}  "
           f"(change {d['acc_diff']['diff']:+.1%}, 95% CI {d['acc_diff']['lo']:+.1%} to {d['acc_diff']['hi']:+.1%})")
     print(f"fixed          {c.get('fix', 0)}")
-    print(f"broken         {c.get('flip', 0)}  ({d['flip_rate']:.1%}, 95% CI {d['flip_ci'][0]:.1%}-{d['flip_ci'][1]:.1%})")
+    print(f"broken         {c.get('flip', 0)}  ({d['flip_rate']:.1%} of all tickets, 95% CI {d['flip_ci'][0]:.1%}-{d['flip_ci'][1]:.1%}; "
+          f"{d['flip_rate_of_right']:.1%} of the {d['old_right']} the old model got right)")
     print(f"same mistake   {c.get('both_wrong_same', 0)}  ({d['inherited']:.0%} of the old model's mistakes)")
     print(f"McNemar p      {d['mcnemar_p']:.3g}")
     for name, s in d["slices"].items():

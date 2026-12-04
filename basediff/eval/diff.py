@@ -39,11 +39,14 @@ def compare(old: list[dict], new: list[dict]) -> dict:
     old_right = sum(r["all_correct"] for r in old)
     old_wrong = n - old_right
     res = {
-        "n": n, "counts": dict(c),
+        "n": n, "old_right": old_right, "counts": dict(c),
         "old_acc": old_right / n, "new_acc": sum(r["all_correct"] for r in new) / n,
         "acc_diff": paired_bootstrap([r["all_correct"] for r in old], [r["all_correct"] for r in new]),
         # flip rate per item (share of all items that flipped), the plan's headline rate
         "flip_rate": c["flip"] / n, "flip_ci": wilson(c["flip"], n),
+        # the same flips as a share of the items the old model got right (what a user loses)
+        "flip_rate_of_right": c["flip"] / old_right if old_right else 0.0,
+        "flip_ci_of_right": wilson(c["flip"], old_right) if old_right else (0.0, 0.0),
         "fix_rate": c["fix"] / n,
         "mcnemar_p": mcnemar_exact(c["flip"], c["fix"]),
         # of the old model's errors, how many the new model reproduces exactly

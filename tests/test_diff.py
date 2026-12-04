@@ -17,6 +17,7 @@ def test_outcome_counts():
     d = compare(old, new)
     assert d["counts"] == {"both_right": 1, "flip": 1, "fix": 1, "both_wrong_same": 1, "both_wrong_diff": 1}
     assert d["flip_rate"] == 0.2 and d["fix_rate"] == 0.2
+    assert d["flip_rate_of_right"] == 0.5  # one of the two tickets the old model got right broke
     assert d["inherited"] == 1 / 3  # one of the old model's three mistakes is repeated exactly
 
 
