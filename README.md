@@ -7,15 +7,20 @@ Eval dashboards score each model on its own. basediff is paired: it lines up the
 ## Quickstart (30 seconds, no GPU)
 
 ```bash
-git clone https://github.com/ayeangad/basediff && cd basediff
-pip install -e .        # no dependencies (or, without cloning: pip install git+https://github.com/ayeangad/basediff)
+pip install git+https://github.com/ayeangad/basediff     # no dependencies
+basediff demo           # writes example files to ./basediff-demo and compares them
+```
+
+`basediff demo` runs this command on the files it writes (from a clone, the same files are in `examples/toolcall/`):
+
+```bash
 basediff compare examples/toolcall/old.jsonl examples/toolcall/new.jsonl \
     --gold examples/toolcall/gold.jsonl --scorer tool-call --slice-by kind \
-    --floor examples/toolcall/old_seed2.jsonl --html report.html
+    --floor examples/toolcall/old_seed2.jsonl --html report.html --show 1
 ```
 
 ```
-keys           gold `gold`; old `pred`; new `pred`; scorer tool-call
+keys           gold `gold`; old `pred`; new `pred`; scorer tool-call; matched by `id`
 items          400
 accuracy       old 84.0%  new 90.2%  (change +6.2%, 95% CI +1.5% to +10.8%)
 fixed          62
@@ -30,6 +35,12 @@ verdict        BLOCK
   accuracy  pass       accuracy change +6.2% [+1.4%, +11.1%], margin -2.0%
   noise     fail       broken 9.2% vs floor 0.2%: excess +9.0% [+6.0%, +11.9%], tolerance 2.0%
   slices    fail       breaking clearly above 5% over the floor in: kind=multi
+broken examples (1 of 37; --show N for more, --html for all)
+  id 5  [wrong value in `city`]
+    expected  [{"name": "get_weather", "arguments": {"city": "Chennai"}}]
+    old       <tool_call> {"name": "get_weather", "arguments": {"city": "Chennai"}} </tool_call>
+    new       <tool_call> <function=get_weather> <parameter=city> Jaipur </parameter> </function> </too…
+wrote          html: report.html
 ```
 
 The demo data is synthetic (`examples/toolcall/make_demo.py`): the new model is 6 points better overall but drops the second call on multi-call requests and swaps units on conversions. The predictions are raw Qwen output, `<tool_call>` JSON blocks for the old model and the qwen3_coder XML form for the new one.
@@ -40,15 +51,28 @@ The demo data is synthetic (`examples/toolcall/make_demo.py`): the new model is 
 
 ## Inputs
 
-One JSONL row per item, matched by `id` (`3000` and `"3000"` match). Gold can be its own file (`--gold`) or a key inside the old model's file. Keys are detected (`gold`, `expected`, `label`, …; `pred`, `prediction`, `response`, …) and printed on the first line; override with `--gold-key`, `--pred-key`, `--id-key`. A gold id with no prediction stops the run (a join bug must not look like a regression) unless you pass `--allow-missing`.
+The everyday case is three files and no flags:
+
+```bash
+basediff compare old.jsonl new.jsonl --gold gold.jsonl
+```
+
+- **Formats:** JSONL, a JSON array of objects, or CSV/TSV (by extension).
+- **Matching:** rows are matched by `id` (`3000` and `"3000"` match; another column with `--id-key`). If no file has ids, rows are matched by line order and the counts must agree. A gold id with no prediction stops the run (a join bug must not look like a regression) unless you pass `--allow-missing`.
+- **Keys:** detected and printed on the first line: gold from `gold`, `expected`, `label`, `target`, `answer`, `output`; predictions from `pred`, `prediction`, `response`, `completion`, `output`, `answer`, `raw`, `text`, `content`. Override with `--gold-key` and `--pred-key`.
+- **No gold file:** gold can be a column in the old model's file.
+- **One file with both models:** `basediff compare both.jsonl` reads columns `old` and `new` (or `--old-key base --new-key tuned`).
+- **Provider responses:** a saved OpenAI chat completion or Responses object, or an Anthropic message, is unwrapped to its text (or its tool calls).
+- **Already scored:** rows with `id` and `correct` (true/false; from an LLM judge, unit tests or human review) work with `--scorer given`; no gold or answer column needed.
+- **In the terminal:** the first 3 broken items are printed with expected, old and new answers (`--show N`, `--show 0` to hide); `--html` shows all of them.
 
 | `--scorer` | Correct when | Says what broke |
 |---|---|---|
-| `normalized` (default) | same answer ignoring case and whitespace; `"5"` = `5`, `"true"` = `true` | — |
+| `normalized` (default) | same answer ignoring case, whitespace and punctuation around it (`Paris.` = `paris`); `"5"` = `5`, `"true"` = `true` | — |
 | `exact` | same trimmed string | — |
 | `json-fields` | every gold field (or `--fields a,b`) matches; JSON is pulled out of raw text | which field |
 | `tool-call` | same calls, order-insensitive; OpenAI, `{"name","arguments"}`, Qwen `<tool_call>` JSON or qwen3_coder XML | no call, wrong tool, missing call, missing / extra argument, wrong value in an argument |
-| `given` | the row already has `correct: true/false` (LLM judge, unit tests, human review); no gold needed | — |
+| `given` | the row already has `correct: true/false` | — |
 | `file.py:fn` | your function `fn(pred, gold)` returns a bool or `{part: bool}` | the parts you return |
 
 `--strict-types` turns off type coercion. `--slice-by col …` slices by any gold column (default: a `slices` dict if present).
