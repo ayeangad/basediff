@@ -7,7 +7,7 @@ A specialist is a small model fine-tuned for one job. When a better base model s
 basediff:
 1. rebuilds a specialist on a new base six different ways;
 2. compares old and new **ticket by ticket**: fixes, negative flips (old right → new wrong), copied errors and per-slice changes, all against a seed-noise floor;
-3. gives a SHIP / REVIEW / BLOCK verdict.
+3. applies the pre-registered SHIP / REVIEW / BLOCK gate (`basediff diff --floor ...`).
 
 Everything ran on a laptop (GTX 1650 Ti, 4 GB) for $0.
 
@@ -32,7 +32,7 @@ Task: extract 7 fields from messy synthetic payments-ops tickets. The old specia
 **Takeaways**
 1. Fine-tuning still matters at this size: prompting the new base alone scores 0–3%.
 2. Rebuilding from the old model's logs scores *below* the old model. It copies its mistakes and its outdated rule.
-3. The best rebuild gains 11 points but breaks 13% of tickets that used to work, 6× the seed noise. Net accuracy hides this; the per-example diff does not.
+3. The best rebuild gains 11 points but breaks 79 tickets: 13.2% of all tickets (6× the seed noise), or 21.1% of the 374 the old model got right. Net accuracy hides this; the per-example diff does not. Under the gate, every rebuild is BLOCK on test_id.
 4. A small label budget goes a long way where the business changed (new formats). It does not fix a stale rule that the logs repeat many times.
 5. No rebuild loses general ability (ARC-Easy, all changes within CI of 0).
 
@@ -88,18 +88,23 @@ Or with make: `make data`, `make test`, `make queue`, `make report`.
 Compare any two models on any labelled test set:
 
 ```bash
-basediff diff --old runs/A/test_id.preds.jsonl --new runs/R1-log/test_id.preds.jsonl --gold data/test_id.jsonl
+basediff diff --old runs/A/test_id.preds.jsonl --new runs/R1-log/test_id.preds.jsonl --gold data/test_id.jsonl \
+    --floor runs/A_prime/test_id.preds.jsonl
 ```
 
 ```
 tickets        600
 accuracy       old 62.3%  new 73.2%  (change +10.8%, 95% CI +6.2% to +15.5%)
 fixed          144
-broken         79  (13.2%, 95% CI 10.7%-16.1%)
+broken         79  (13.2% of all tickets, 95% CI 10.7%-16.1%; 21.1% of the 374 the old model got right)
 same mistake   49  (22% of the old model's mistakes)
 McNemar p      1.6e-05
   slice ambiguous_purpose  n=142  broken 26  (18.3%)
   ...
+verdict        BLOCK
+  accuracy  pass       change +10.8% [+6.2%, +15.5%]
+  floor     fail       flips [10.7%, 16.1%] vs floor [1.1%, 3.5%]
+  slices    fail       over 5%: heldout_wording, ambiguous_purpose, policy_affected, hard
 ```
 
 Add `--out diff.json` for the full result, including per-slice intervals and the broken ticket ids.
