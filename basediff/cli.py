@@ -1,7 +1,10 @@
-"""Command line: `basediff compare | diff | report | data`.
+"""Command line: `basediff demo | compare | diff | report | data`.
 
-    basediff compare OLD.jsonl NEW.jsonl [--gold GOLD.jsonl] [--scorer ...] [--floor OLD_RUN2.jsonl | --max-broken RATE]
-                     [--slice-by COL ...] [--html report.html] [--md report.md] [--json result.json]
+    basediff demo                        # make example files and run a comparison on them
+    basediff compare OLD NEW [--gold GOLD] [--scorer ...] [--floor OLD_RUN2 | --max-broken RATE]
+                     [--slice-by COL ...] [--show N] [--html report.html] [--md report.md] [--json result.json]
+    basediff compare BOTH.jsonl --old-key old --new-key new    # one file with both answers
+    Files: JSONL, a JSON array, or CSV.
     basediff diff --old A.preds.jsonl --new B.preds.jsonl --gold test.jsonl [--floor A2.preds.jsonl]   # payments study
     basediff report                      # rebuild results/ from saved predictions (payments study)
     basediff data --out data --seed 0    # regenerate the synthetic payments task
@@ -10,6 +13,7 @@
 """
 import argparse
 import json
+import shlex
 import sys
 from pathlib import Path
 
@@ -37,7 +41,8 @@ def print_summary(res: dict, v: dict, where: list, what: str = "items") -> None:
     d, fl = res["diff"], res["floor"]
     c, f = d["counts"], d["files"]
     keys = f"gold `{f['gold']['key']}`" if f["gold"]["key"] else "no gold (rows marked correct/incorrect)"
-    print(f"keys           {keys}; old `{f['old']['key']}`; new `{f['new']['key']}`; scorer {f['scorer']}")
+    match = "matched by line order (no ids)" if f.get("matched_by") == "order" else f"matched by `{f.get('matched_by', 'id')}`"
+    print(f"keys           {keys}; old `{f['old']['key'] or '-'}`; new `{f['new']['key'] or '-'}`; scorer {f['scorer']}; {match}")
     for name in ("old", "new", "floor"):
         info = f.get(name)
         if info and (info["missing"] or info["extra"]):
@@ -70,6 +75,29 @@ def print_summary(res: dict, v: dict, where: list, what: str = "items") -> None:
         print(f"  {name:<9} {ch['status']:<10} {ch['detail']}")
 
 
+def _clip(v, n=90) -> str:
+    t = v if isinstance(v, str) else json.dumps(v, ensure_ascii=False)
+    t = " ".join(str(t).split())
+    return t if len(t) <= n else t[: n - 1] + "…"
+
+
+def print_examples(res: dict, k: int) -> None:
+    ids = res["diff"]["flip_ids"][:k]
+    if not ids:
+        return
+    total = len(res["diff"]["flip_ids"])
+    print(f"broken examples ({len(ids)} of {total}; --show N for more, --html for all)")
+    for i in ids:
+        g = res["gold"][i]
+        new_p, new_s = res["new"][i]
+        reason = f"  [{new_s.reason}]" if new_s.reason else ""
+        print(f"  id {i}{reason}")
+        if g["__gold__"] is not None:
+            print(f"    expected  {_clip(g['__gold__'])}")
+        print(f"    old       {_clip(res['old'][i][0])}")
+        print(f"    new       {_clip(new_p)}")
+
+
 def result_json(res: dict, v: dict, where: list) -> dict:
     def clean(d):
         out = {k: x for k, x in d.items() if k != "kinds"}
@@ -90,11 +118,13 @@ def _compare(a) -> int:
     res = compare_files(a.old, a.new, a.gold, a.scorer, floor_path=a.floor,
                         fields=a.fields.split(",") if a.fields else None, slice_by=a.slice_by,
                         id_key=a.id_key, gold_key=a.gold_key, pred_key=a.pred_key,
+                        old_key=a.old_key, new_key=a.new_key,
                         allow_missing=a.allow_missing, strict_types=a.strict_types)
     v = gate(res["diff"], res["floor"], max_broken=a.max_broken, tolerance=a.tolerance,
              slice_tolerance=a.slice_tolerance)
     where = where_it_breaks(res["diff"])
     print_summary(res, v, where)
+    print_examples(res, a.show)
     if a.json:
         Path(a.json).write_text(json.dumps(result_json(res, v, where), indent=2, default=str))
     if a.md:
@@ -121,6 +151,22 @@ def _diff(a) -> int:
     return 0
 
 
+def _demo(a) -> int:
+    from basediff.core.demo import build
+    out = Path(a.dir)
+    paths = build(out)
+    html = out / "report.html"
+    argv = ["compare", str(paths["old"]), str(paths["new"]), "--gold", str(paths["gold"]), "--scorer", "tool-call",
+            "--slice-by", "kind", "--floor", str(paths["old_seed2"]), "--input-key", "input",
+            "--html", str(html), "--title", "basediff demo (synthetic tool-calling data)"]
+    print(f"Synthetic demo: an old and a new tool-calling model on 400 requests, files in {out}/\n")
+    print("$ basediff " + shlex.join(argv) + "\n")
+    rc = main(argv)
+    print(f"\nOpen {html} in a browser. Exit code {rc} ({ {0: 'SHIP', 1: 'REVIEW', 2: 'BLOCK'}.get(rc, 'error') }).")
+    print("Next: run the same command on your own files: one row per item, JSONL / JSON array / CSV.")
+    return 0
+
+
 def _report(a) -> int:
     from basediff.report import main
     main()
@@ -138,12 +184,18 @@ def build_parser() -> Parser:
     ap.add_argument("--version", action="version", version=f"basediff {__version__}")
     sub = ap.add_subparsers(dest="cmd", required=True, parser_class=Parser)
 
+    dm = sub.add_parser("demo", help="make example files and run a comparison on them (start here)")
+    dm.add_argument("--dir", default="basediff-demo", help="where to write the files (default ./basediff-demo)")
+    dm.set_defaults(fn=_demo)
+
     m = sub.add_parser("compare", help="compare two models' predictions on any labelled task",
                        description="Per-example comparison of an old and a new model, with a SHIP / REVIEW / "
                                    "BLOCK verdict. Exit code: 0 SHIP, 1 REVIEW, 2 BLOCK, 64 error.")
-    m.add_argument("old", help="old model's predictions (JSONL, one row per item with an id)")
-    m.add_argument("new", help="new model's predictions (JSONL)")
-    m.add_argument("--gold", help="labelled items (JSONL). Default: a gold key inside OLD")
+    m.add_argument("old", help="old model's predictions (JSONL, JSON array or CSV; one row per item)")
+    m.add_argument("new", nargs="?", help="new model's predictions; omit if OLD holds both (see --old-key)")
+    m.add_argument("--gold", help="labelled items. Default: a gold column inside OLD")
+    m.add_argument("--old-key", help="column with the old model's answer (one file holding both: default `old`)")
+    m.add_argument("--new-key", help="column with the new model's answer (one file holding both: default `new`)")
     m.add_argument("--scorer", default="normalized",
                    help="normalized (default) | exact | json-fields | tool-call | given | file.py:fn | module:fn")
     m.add_argument("--fields", help="json-fields: comma-separated fields to grade (default: all gold keys)")
@@ -155,7 +207,7 @@ def build_parser() -> Parser:
     m.add_argument("--slice-tolerance", type=float, default=0.05,
                    help="a slice blocks if its breaking is clearly above this over the noise level (default 0.05)")
     m.add_argument("--slice-by", nargs="+", help="gold columns to slice by (default: `slices` if present)")
-    m.add_argument("--id-key", default="id")
+    m.add_argument("--id-key", default="id", help="id column (default `id`; if no file has one, rows match by order)")
     m.add_argument("--gold-key", help="gold answer key (default: first of gold/expected/label/target/answer/output)")
     m.add_argument("--pred-key", help="prediction key (default: first of pred/prediction/response/completion/output/answer/raw)")
     m.add_argument("--allow-missing", action="store_true", help="score gold ids with no prediction as wrong instead of stopping")
@@ -163,6 +215,7 @@ def build_parser() -> Parser:
     m.add_argument("--html", help="write a self-contained HTML report (no network requests)")
     m.add_argument("--md", help="write a Markdown summary (for a pull-request comment)")
     m.add_argument("--json", help="write the full result as JSON")
+    m.add_argument("--show", type=int, default=3, help="broken examples to print (default 3; 0 for none)")
     m.add_argument("--max-examples", type=int, default=200, help="examples per kind in the HTML report (default 200)")
     m.add_argument("--title", default="basediff report")
     m.set_defaults(fn=_compare)
@@ -184,7 +237,22 @@ def build_parser() -> Parser:
     return ap
 
 
+GETTING_STARTED = """basediff: compare an old and a new model example by example.
+
+  basediff demo                                   try it on example files (start here)
+  basediff compare old.jsonl new.jsonl --gold gold.jsonl
+  basediff compare old.jsonl new.jsonl --gold gold.jsonl --scorer tool-call --floor old_run2.jsonl --html report.html
+  basediff compare both.jsonl --old-key old --new-key new
+
+Files: JSONL, JSON array or CSV, one row per item. `basediff compare -h` lists every option.
+Exit code: 0 SHIP, 1 REVIEW, 2 BLOCK, 64 error."""
+
+
 def main(argv=None) -> int:
+    argv = sys.argv[1:] if argv is None else argv
+    if not argv:
+        print(GETTING_STARTED)
+        return 0
     a = build_parser().parse_args(argv)
     try:
         return a.fn(a)
