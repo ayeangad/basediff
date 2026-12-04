@@ -61,7 +61,7 @@ basediff compare old.jsonl new.jsonl --gold gold.jsonl
 - **Matching:** rows are matched by `id` (`3000` and `"3000"` match; another column with `--id-key`). If no file has ids, rows are matched by line order and the counts must agree. A gold id with no prediction stops the run (a join bug must not look like a regression) unless you pass `--allow-missing`.
 - **Keys:** detected and printed on the first line: gold from `gold`, `expected`, `label`, `target`, `answer`, `output`; predictions from `pred`, `prediction`, `response`, `completion`, `output`, `answer`, `raw`, `text`, `content`. Override with `--gold-key` and `--pred-key`.
 - **No gold file:** gold can be a column in the old model's file.
-- **One file with both models:** `basediff compare both.jsonl` reads columns `old` and `new` (or `--old-key base --new-key tuned`).
+- **One file with both models:** `basediff compare both.jsonl` reads columns `old` and `new` (or `--old-key base --new-key tuned`); giving the same file twice with one key is an error, since nothing could differ.
 - **Provider responses:** a saved OpenAI chat completion or Responses object, or a message made of content blocks (`{"type": "message", "content": [...]}`), is unwrapped to its text (or its tool calls).
 - **Already scored:** rows with `id` and `correct` (true/false; from an LLM judge, unit tests or human review) work with `--scorer given`; no gold or answer column needed.
 - **In the terminal:** the first 3 broken items are printed with expected, old and new answers (`--show N`, `--show 0` to hide); `--html` shows all of them.
@@ -70,6 +70,7 @@ basediff compare old.jsonl new.jsonl --gold gold.jsonl
 |---|---|---|
 | `normalized` (default) | same answer ignoring case, whitespace and punctuation around it (`Paris.` = `paris`); `"5"` = `5`, `"true"` = `true` | — |
 | `exact` | same trimmed string | — |
+| `contains` | the gold answer appears inside the answer after the same normalising (`The capital is Paris.` contains `paris`); a substring test, so `4` is also found in `14` | — |
 | `json-fields` | every gold field (or `--fields a,b`) matches; JSON is pulled out of raw text | which field |
 | `tool-call` | same calls, order-insensitive; OpenAI, `{"name","arguments"}`, Qwen `<tool_call>` JSON or qwen3_coder XML | no call, wrong tool, missing call, missing / extra argument, wrong value in an argument |
 | `given` | the row already has `correct: true/false` | — |

@@ -197,7 +197,7 @@ def build_parser() -> Parser:
     m.add_argument("--old-key", help="column with the old model's answer (one file holding both: default `old`)")
     m.add_argument("--new-key", help="column with the new model's answer (one file holding both: default `new`)")
     m.add_argument("--scorer", default="normalized",
-                   help="normalized (default) | exact | json-fields | tool-call | given | file.py:fn | module:fn")
+                   help="normalized (default) | exact | contains | json-fields | tool-call | given | file.py:fn | module:fn")
     m.add_argument("--fields", help="json-fields: comma-separated fields to grade (default: all gold keys)")
     m.add_argument("--strict-types", action="store_true", help="\"5\" no longer equals 5, nor \"true\" true")
     noise = m.add_argument_group("noise level (one of these makes SHIP possible)")
