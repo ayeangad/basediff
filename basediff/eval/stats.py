@@ -1,9 +1,10 @@
-"""Paired statistics used everywhere (PORT_PLAN v2 §5.4). All models answer the same items."""
+"""Paired statistics used everywhere (PORT_PLAN v2 §5.4). All models answer the same items.
+
+Pure Python, so `basediff compare` installs without numpy/scipy.
+"""
 
 import math
 import random
-
-from scipy.stats import binomtest
 
 Z95 = 1.959963984540054
 
@@ -24,7 +25,11 @@ def mcnemar_exact(b: int, c: int) -> float:
     (b = old right / new wrong, c = old wrong / new right)."""
     if b + c == 0:
         return 1.0
-    return binomtest(b, b + c, 0.5).pvalue
+    # exact two-sided binomial test at p = 0.5: the distribution is symmetric, so the
+    # p-value is twice the smaller tail (same as scipy.stats.binomtest for p = 0.5)
+    n, k = b + c, min(b, c)
+    tail = sum(math.comb(n, i) for i in range(k + 1)) / 2 ** n
+    return min(1.0, 2 * tail)
 
 
 def paired_bootstrap(
