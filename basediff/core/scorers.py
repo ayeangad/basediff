@@ -3,7 +3,8 @@
 A scorer is `fn(pred, gold, row) -> Score`; `pred` is None when the model gave no answer
 and `row` is the whole prediction row. Built in:
   exact        whitespace-trimmed string equality (case-sensitive)
-  normalized   case- and whitespace-insensitive; "5" equals 5 and "true" equals true
+  normalized   case-, whitespace- and edge-punctuation-insensitive ("Paris." equals "paris");
+               "5" equals 5 and "true" equals true
   json-fields  gold is a JSON object; every field (or --fields) must match; says which field broke
   tool-call    function calls: OpenAI shape, plain {"name", "arguments"}, Qwen <tool_call> JSON
                blocks or the qwen3_coder XML form; one or many, order-insensitive; says why
@@ -105,10 +106,20 @@ def exact(pred, gold, row=None) -> Score:
     return Score(ok, canonical=p, reason=None if ok else ("no answer" if p is None else "different text"))
 
 
+_EDGE = " \t\n.,;:!?\"'`*"
+
+
+def norm_text(v, strict=False):
+    """norm() plus, for a plain text answer, no punctuation or quotes around it."""
+    if isinstance(v, str):
+        v = v.strip(_EDGE) or v
+    return norm(v, strict)
+
+
 def normalized_scorer(strict=False):
     def normalized(pred, gold, row=None) -> Score:
-        p = None if pred is None else norm(pred, strict)
-        ok = p is not None and p == norm(gold, strict)
+        p = None if pred is None else norm_text(pred, strict)
+        ok = p is not None and p == norm_text(gold, strict)
         return Score(ok, canonical=None if p is None else _key(p),
                      reason=None if ok else ("no answer" if p is None else "different answer"))
     return normalized
@@ -250,8 +261,12 @@ tool_call = tool_call_scorer()
 
 def given(pred, gold, row=None) -> Score:
     v = (row or {}).get("correct")
+    if isinstance(v, str) and v.strip().lower() in ("true", "false", "1", "0", "yes", "no"):
+        v = v.strip().lower() in ("true", "1", "yes")  # CSV
+    elif isinstance(v, int) and v in (0, 1):
+        v = bool(v)
     if not isinstance(v, bool):
-        raise BasediffError("given: each prediction row needs `correct: true/false`")
+        raise BasediffError("given: each prediction row needs `correct` (true/false)")
     return Score(v, canonical=None if pred is None else _key(norm(pred)), reason=None if v else "marked wrong")
 
 
