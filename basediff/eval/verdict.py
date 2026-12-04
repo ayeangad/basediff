@@ -41,8 +41,11 @@ def verdict(diff: dict, floor: dict | None = None) -> dict:
     slices = {name: _status(*s["flip_ci"], SLICE_MAX_FLIP)
               for name, s in diff["slices"].items() if s["n"] >= SLICE_MIN_N}
     worst = "fail" if "fail" in slices.values() else ("borderline" if "borderline" in slices.values() else "pass")
-    bad = [k for k, v in slices.items() if v != "pass"]
-    checks["slices"] = {"status": worst, "detail": "all slices clear" if not bad else "over 5%: " + ", ".join(bad),
+    fails = [k for k, v in slices.items() if v == "fail"]
+    border = [k for k, v in slices.items() if v == "borderline"]
+    parts = ([f"above 5%: {', '.join(fails)}"] if fails else []) + \
+            ([f"CI straddles 5%: {', '.join(border)}"] if border else [])
+    checks["slices"] = {"status": worst, "detail": "; ".join(parts) or "all slices clear",
                         "per_slice": slices}
     statuses = [c["status"] for c in checks.values()]
     v = "BLOCK" if "fail" in statuses else ("REVIEW" if "borderline" in statuses else "SHIP")
