@@ -1,4 +1,5 @@
 """Paired statistics used everywhere (PORT_PLAN v2 §5.4). All models answer the same items."""
+
 import math
 import random
 
@@ -26,14 +27,22 @@ def mcnemar_exact(b: int, c: int) -> float:
     return binomtest(b, b + c, 0.5).pvalue
 
 
-def paired_bootstrap(x: list[bool], y: list[bool], n_boot: int = 1000, seed: int = 0) -> dict:
+def paired_bootstrap(
+    x: list[bool], y: list[bool], n_boot: int = 1000, seed: int = 0
+) -> dict:
     """Mean difference y - x over paired items with a percentile 95% CI."""
     assert len(x) == len(y)
     n = len(x)
     rng = random.Random(seed)
     diffs = [int(b) - int(a) for a, b in zip(x, y)]
-    boots = sorted(sum(diffs[rng.randrange(n)] for _ in range(n)) / n for _ in range(n_boot))
-    return {"diff": sum(diffs) / n, "lo": boots[int(0.025 * n_boot)], "hi": boots[int(0.975 * n_boot) - 1]}
+    boots = sorted(
+        sum(diffs[rng.randrange(n)] for _ in range(n)) / n for _ in range(n_boot)
+    )
+    return {
+        "diff": sum(diffs) / n,
+        "lo": boots[int(0.025 * n_boot)],
+        "hi": boots[int(0.975 * n_boot) - 1],
+    }
 
 
 def holm(pvals: dict[str, float]) -> dict[str, float]:
