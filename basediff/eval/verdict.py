@@ -7,7 +7,7 @@ Three checks on a diff (basediff.eval.diff.compare) of old vs new:
 3. slices: no slice with n >= 50 has a flip-rate CI above 5%.
 
 The pre-registration says REVIEW when "any of these is borderline" without defining it.
-Here (added after the results, see docs/log.md D15) a check is borderline when its
+Here (added after the results, see docs/log.md D16) a check is borderline when its
 95% CI straddles the threshold, and fails when the whole CI is on the wrong side:
   accuracy  pass lo >= 0      borderline lo < 0 <= hi    fail hi < 0
   floor     pass CIs overlap  fail otherwise (borderline if no floor was given)
