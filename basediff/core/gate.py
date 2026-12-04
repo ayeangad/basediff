@@ -5,13 +5,17 @@ gate and stays unchanged so its results reproduce. This one is built so that les
 evidence can never give a more lenient verdict.
 
 Checks (each pass / borderline / fail):
+All gate intervals are Bonett-Price adjusted paired intervals (closed form; unlike a
+bootstrap they do not collapse to [0, 0] when nothing differs) or Wilson intervals.
+The printed accuracy line uses a paired bootstrap, as in the study.
+
   accuracy  paired 95% CI of the accuracy change (non-inferiority with margin --tolerance):
             pass if lo >= -tolerance; fail if hi < 0 and lo < -tolerance (clearly worse);
             borderline otherwise.
   noise     how much breaking is acceptable, from one of:
               --floor FILE      the old model run again (another seed, or a second sample).
                                 Paired excess = broken(old->new) - broken(old->floor) on the
-                                same items, bootstrap 95% CI, against --tolerance (default 2 pts).
+                                same items, 95% CI, against --tolerance (default 2 pts).
               --max-broken R    a stated budget: Wilson 95% CI of the broken rate against R.
               neither           borderline: no noise level, so the best verdict is REVIEW.
             pass if the CI's upper end <= threshold, fail if its lower end > threshold.
@@ -24,9 +28,8 @@ borderline the output says roughly how many items would settle it.
 Any fail -> BLOCK; else any borderline -> REVIEW; else SHIP.
 """
 import math
-import random
 
-from basediff.eval.stats import paired_bootstrap, wilson
+from basediff.eval.stats import bonett_price, wilson
 
 Z95 = 1.959963984540054
 
@@ -41,15 +44,6 @@ def _z(alpha: float) -> float:
         else:
             hi = mid
     return (lo + hi) / 2
-
-
-def _boot_ci(x: list[int], y: list[int], alpha: float, n_boot: int = 2000, seed: int = 0):
-    n = len(x)
-    rng = random.Random(seed)
-    d = [b - a for a, b in zip(x, y)]
-    boots = sorted(sum(d[rng.randrange(n)] for _ in range(n)) / n for _ in range(n_boot))
-    k = max(0, int(alpha / 2 * n_boot))
-    return sum(d) / n, boots[k], boots[min(n_boot - 1, n_boot - 1 - k)]
 
 
 def _status(lo: float, hi: float, threshold: float) -> str:
@@ -70,19 +64,20 @@ def gate(diff: dict, floor: dict | None = None, *, max_broken: float | None = No
     new_flip = [int(diff["kinds"][i] == "flip") for i in ids]
     checks = {}
 
-    a = diff["acc_diff"]
-    acc = "pass" if a["lo"] >= -tolerance else ("fail" if a["hi"] < 0 else "borderline")
+    old_ok = [diff["kinds"][i] in ("both_right", "flip") for i in ids]
+    new_ok = [diff["kinds"][i] in ("both_right", "fix") for i in ids]
+    est, alo, ahi = bonett_price(old_ok, new_ok)
+    acc = "pass" if alo >= -tolerance else ("fail" if ahi < 0 else "borderline")
     checks["accuracy"] = {"status": acc,
-                          "detail": f"accuracy change {a['diff']:+.1%} [{a['lo']:+.1%}, {a['hi']:+.1%}], "
-                                    f"margin -{tolerance:.1%}"}
+                          "detail": f"accuracy change {est:+.1%} [{alo:+.1%}, {ahi:+.1%}], margin -{tolerance:.1%}"}
 
     if floor is not None:
         fl_flip = [int(floor["kinds"][i] == "flip") for i in ids]
-        ex = paired_bootstrap([bool(v) for v in fl_flip], [bool(v) for v in new_flip], n_boot=2000)
-        lo, hi, thr = ex["lo"], ex["hi"], tolerance
+        ex_d, lo, hi = bonett_price(fl_flip, new_flip)
+        thr = tolerance
         checks["noise"] = {"status": _status(lo, hi, thr), "source": "floor",
                            "detail": f"broken {sum(new_flip) / n:.1%} vs floor {sum(fl_flip) / n:.1%}: "
-                                     f"excess {ex['diff']:+.1%} [{lo:+.1%}, {hi:+.1%}], tolerance {thr:.1%}"}
+                                     f"excess {ex_d:+.1%} [{lo:+.1%}, {hi:+.1%}], tolerance {thr:.1%}"}
     elif max_broken is not None:
         lo, hi = wilson(sum(new_flip), n)
         thr = max_broken
@@ -103,7 +98,7 @@ def gate(diff: dict, floor: dict | None = None, *, max_broken: float | None = No
         y = [new_flip[j] for j in idx]
         if floor is not None:
             x = [fl_flip[j] for j in idx]
-            est, slo, shi = _boot_ci(x, y, alpha)
+            est, slo, shi = bonett_price(x, y, _z(alpha))
         else:
             base = max_broken or 0.0
             slo, shi = wilson(sum(y), len(y), _z(alpha))

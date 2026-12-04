@@ -50,6 +50,21 @@ def paired_bootstrap(
     }
 
 
+def bonett_price(x: list, y: list, z: float = Z95) -> tuple[float, float, float]:
+    """Adjusted Wald interval for a paired difference of proportions, mean(y) - mean(x)
+    (Bonett & Price 2012). Adds one pseudo-count to each discordant cell, so it keeps a
+    sensible width when no item differs (a bootstrap collapses to [0, 0] there).
+    Returns (estimate, lo, hi); the estimate is the plain observed difference."""
+    n = len(x)
+    assert n == len(y) and n > 0
+    n12 = sum(1 for a, b in zip(x, y) if b and not a)
+    n21 = sum(1 for a, b in zip(x, y) if a and not b)
+    p12, p21 = (n12 + 1) / (n + 2), (n21 + 1) / (n + 2)
+    d = p12 - p21
+    se = math.sqrt(max(0.0, p12 + p21 - d * d) / (n + 2))
+    return (n12 - n21) / n, max(-1.0, d - z * se), min(1.0, d + z * se)
+
+
 def holm(pvals: dict[str, float]) -> dict[str, float]:
     """Holm-adjusted p-values (monotone)."""
     items = sorted(pvals.items(), key=lambda kv: kv[1])

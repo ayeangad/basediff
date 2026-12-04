@@ -196,3 +196,47 @@ def test_study_diff_numbers_unchanged(capsys):
     out = capsys.readouterr().out
     for s in ("tickets        600", "fixed          144", "broken         79", "same mistake   49", "verdict        BLOCK"):
         assert s in out
+
+
+# --- zero observed differences must not mean certainty --------------------------------
+def _exact(tmp_path, n, broken=0, floor_broken=0, fixed=0, tag=""):
+    """Exact counts: old right on the first 80% of items; new breaks `broken` of those and
+    fixes `fixed` of the rest; the floor run breaks `floor_broken` (different items)."""
+    right = int(0.8 * n)
+    gold = [{"id": i, "gold": "a"} for i in range(n)]
+    old = [{"id": i, "pred": "a" if i < right else "b"} for i in range(n)]
+    new = [{"id": i, "pred": ("b" if i < broken else "a") if i < right else ("a" if i - right < fixed else "b")}
+           for i in range(n)]
+    fl = [{"id": i, "pred": "b" if (i < right and right - floor_broken <= i) or i >= right else "a"} for i in range(n)]
+    paths = [write(tmp_path / f"{k}{n}{tag}.jsonl", r) for k, r in zip("gonf", (gold, old, new, fl))]
+    res = compare_files(paths[1], paths[2], paths[0], floor_path=paths[3])
+    return gate(res["diff"], res["floor"])
+
+
+def test_no_flips_on_a_tiny_set_is_review_not_ship(tmp_path):
+    g = write(tmp_path / "g.jsonl", [{"id": i, "gold": "a"} for i in range(15)])
+    o = write(tmp_path / "o.jsonl", [{"id": i, "pred": "a"} for i in range(15)])
+    res = compare_files(o, o, g, floor_path=o)
+    v = gate(res["diff"], res["floor"])
+    assert v["verdict"] == "REVIEW" and v["checks"]["noise"]["status"] == "borderline"
+    assert main(["compare", str(o), str(o), "--gold", str(g), "--floor", str(o)]) == 1
+    # 40 items, the new model fixes 10 and breaks none: still too few items to SHIP
+    assert _exact(tmp_path, 40, broken=0, floor_broken=0, fixed=8)["verdict"] == "REVIEW"
+
+
+def test_no_flips_on_a_large_set_ships(tmp_path):
+    assert _exact(tmp_path, 600)["verdict"] == "SHIP"
+
+
+RANK = {"SHIP": 0, "REVIEW": 1, "BLOCK": 2}
+
+
+@pytest.mark.parametrize("b,f,fx", [(0, 0, 0), (0, 0, 0.1), (0.02, 0.02, 0.1), (0.1, 0.02, 0.15)])
+def test_fewer_items_never_make_ship_easier(tmp_path, b, f, fx):
+    verdicts = {n: _exact(tmp_path, n, round(b * n), round(f * n), round(fx * n), tag=f"{b}{f}{fx}")["verdict"]
+                for n in (600, 200, 60, 20)}
+    ns = sorted(verdicts)
+    for small, large in zip(ns, ns[1:]):
+        if verdicts[small] == "SHIP":
+            assert verdicts[large] == "SHIP", verdicts
+    assert verdicts[20] != "SHIP", verdicts
